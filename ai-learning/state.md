@@ -1,8 +1,8 @@
 # ai-learning state
 
-**Last run:** 2026-11-23T00:30:00Z
-**Window:** 2026-11-16 → 2026-11-23
-**Next run:** 2026-11-30
+**Last run:** 2026-11-30T00:00:00Z
+**Window:** 2026-11-23 → 2026-11-30
+**Next run:** 2026-12-07
 
 ---
 
@@ -18,6 +18,8 @@
 - 2117693181651542387
 - 2118063143167693011
 - 2119873095129550880
+- 2124961485801836573
+- 2125292098165612585
 
 ### @_catwu
 - 2112988751576330487
@@ -51,6 +53,16 @@
 - simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/
 - 2124217876777464269
 - simonwillison.net/2026/Nov/18/daniel-stenberg/
+- simonwillison.net/2026/Nov/24/llm-inflection-points/
+- 2125640464863056148
+- simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+- simonwillison.net/2026/Nov/23/ladybird/
+- simonwillison.net/2026/Nov/23/datasette-charts/
+- simonwillison.net/2026/Nov/24/datasette-charts/
+- simonwillison.net/2026/Nov/24/datasette-agent/
+- simonwillison.net/2026/Nov/24/astra-historical-mystery/
+- simonwillison.net/2026/Nov/25/scott-aaronson/
+- simonwillison.net/2026/Nov/28/datasette-charts/
 
 ### @karpathy
 - 2109361546505966046
@@ -78,6 +90,16 @@
 - 2123800664845500602
 - 2122664990624641421
 - 2123631539942801732
+- 2125098309928812898
+- 2124895744775667767
+- 2124970360445796544
+- 2125267894644916669
+- 2124695652341035179
+- 2124721500821623181
+- 2125110318665793740
+- 2125245031842042301
+- 2125363024169222530
+- 2125620479461573034
 
 ### @swyx
 - latent.space/p/ainews-quasi-riemann-hypothesis-openai
@@ -95,6 +117,13 @@
 - latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/
 - 2122746401482592549
 - 2124583459356373052
+- latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/
+- 2125627281230205435
+- latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/
+- latent.space/p/ainews-inside-the-exploding-coding-data-market/
+- latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/
+- 2125371136943022423
+- latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/
 
 ### @rasbt
 - 2108908657786355788
@@ -105,6 +134,9 @@
 - magazine.sebastianraschka.com/p/understanding-positional-embeddings
 - 2122721652433715481
 - 2123433827234111659
+- 2125245138641490324
+- 2125249956495953973
+- 2124876694830166515
 
 ### @levelsio
 - 2109262337500705094
@@ -116,42 +148,52 @@
 - 2117374984192512391
 - 2120691736657735765
 - 2122807280198463986
+- 2125515439770104282
+- 2124806688947781738
+- 2124839288034775315
+- 2125144248962162798
+- 2125196511126737341
+- 2125592280505704637
 
 ---
 
 ## Recurring themes (per person)
 
-- **bcherny** — Anthropic product & infrastructure; Claude Code enterprise rollouts; product ergonomics. Quiet since Nov 12 (11+ days).
-- **_catwu** — Now at OpenAI leading Core Products; quiet since Nov 5; watch for agent UX and control-surface announcements under her leadership.
-- **alexalbert__** — Customer/field insights on Claude adoption; prompting tips and new-model workflows. Quiet since Nov 12.
-- **simonw** — Security/infra events; practical tool experiments (Datasette Lite rewrite); model capability benchmarks; external sandbox pattern for agents; effort-level tuning on thinking models.
-- **karpathy** — Long-form capability explainers; weekend hacks. Quiet since Nov 7 (16+ days).
-- **emollick** — Evidence-backed AI-at-work claims; Jagged AGI framing; GPT-6.2 Astra early-tester vibe reports; AI+math milestone coverage; single-agent vs multi-agent research; AI scientific communities.
-- **swyx** — AINews dailies; Anthropic IPO coverage; Devin bot multi-agent manager pattern; formal verification as anti-slop tool; OpenAI perplexity metric proposal; Latent Space nearing 1M+ subscribers.
-- **rasbt** — LLM research distilled; LR decay training recipe meta-analysis; Marin Mochi architecture teardown; end-of-year architecture trends roundup still upcoming.
-- **levelsio** — Indie shipping with AI; SaaS existential threat thesis (AGI checkmating niches); AI reply bot blocklist; lifestyle (skip).
+- **bcherny** — Claude Code enterprise product features: Claude Ship (PR automation), MCP-bundled skills; active after a quiet spell; signaling a "close the loop" product push.
+- **_catwu** — At OpenAI Core Products; quiet since Nov 5; watch for agent UX announcements.
+- **alexalbert__** — Customer/field insights on Claude adoption; quiet since Nov 12.
+- **simonw** — Weekly productivity stats (194 Fable 5.2 co-authored commits in 2 weeks); LLM inflection points frame; Datasette toolchain (datasette-charts, datasette-agent iterating fast); code-driven illustrations thesis; math proof aftermath coverage.
+- **karpathy** — 23+ days silent as of Nov 30; last post Nov 7. Watch for return.
+- **emollick** — Anthropic org-change paper; enterprise field reports (2–3 person teams = dozens of people); Walmart/Amazon agent commerce split; AI labs-as-monopoly scenario floated; Riemann aftermath.
+- **swyx** — AINews dailies; Gemini 4 Neon analysis; "attention not tokens is the scarce resource" framing; coding data market; Jensen Huang reinstated (resolved open thread).
+- **rasbt** — Enterprise code ownership = model moat thesis; looped transformers trend (5 models in gallery); Thanksgiving week quiet.
+- **levelsio** — AI spam blocklist project (major ongoing story: user-ID blocking, $600/day cost, Grok 4.7 detection, DDOS attacks); Claude-generated native apps threshold crossed.
 
 ---
 
 ## Open threads to watch
 
-- **Riemann Hypothesis proof** — Levent Alpöge + Claude proof under expert review by Brian Conrad (months of review); Ravi Vakil confirms "so far looking good"; two independent proofs emerged in one week. Watch for formal peer review acceptance — the story of the year if confirmed.
-- **Jensen Huang / NVIDIA** — Jensen posted open letter saying he would return if the Board decides it's best; active open thread; watch for board statement on return/governance/CUDA open-source.
-- **Devin bots (Cognition)** — launched week of Nov 17; swyx is one of the first hands-on users; watch for broader adoption reports and pricing/team plan details.
-- **Anthropic IPO stabilization** — ANT closed $97.17 on day one; watch for price action stabilization and analyst coverage on compute commitments vs usage-based revenue split.
-- **Cat Wu at OpenAI Core Products** — quiet since Nov 5; watch for her first agent UX announcements under OpenAI leadership.
-- **rasbt's end-of-year architecture trends analysis** — explicitly flagged as upcoming; Marin Mochi 535B, Kolibri-1, and constant-LR + checkpoint-averaging trend are likely fodder.
-- **karpathy** — 16+ days quiet; watch for a weekend hack or capability post.
+- **Riemann Hypothesis proof** — Brian Conrad review ongoing; Scott Aaronson called it "a whole new continent of mathematical truth"; swyx AINews: 20 AI-assisted proofs in November alone. Watch for formal peer review acceptance or rebuttal.
+- **Claude Ship** — Just launched in beta for Team/Enterprise; watch for GA timeline and feature additions.
+- **MCP-bundled skills** — Just launched (bcherny Nov 24); watch for ecosystem adoption by popular MCP servers.
+- **Gemini 4 Neon** — Beats Fable+Astra on LiveBench; watch for independent benchmark replication and community adoption reports.
+- **Jensen Huang reinstated at NVIDIA** — Resolved (Nov 23): board confirmed return; open-source CUDA thread still active; watch for NVIDIA governance/product announcements under restored leadership.
+- **Levelsio AI spam blocklist** — Ongoing; $600/day spend, DDOS attacks by spammers, Grok 4.7-based detection; will likely submit algorithm to X. Watch for platform-level adoption.
+- **Anthropic org-change paper** — Emollick highlighted Nov 24; watch for broader coverage and enterprise adoption implications.
+- **karpathy** — 23+ days silent; watch for a return post.
+- **rasbt's end-of-year architecture trends roundup** — Still expected; constant-LR + checkpoint averaging trend, looped transformers now a confirmed pattern.
+- **Cat Wu at OpenAI Core Products** — Still quiet; watch for first agent UX announcements.
 
 ---
 
-## Notes for next run (2026-11-30)
+## Notes for next run (2026-12-07)
 
-- **Riemann proof** — top priority follow-up: has Brian Conrad given a verdict? Has any other expert weighed in?
-- **Jensen Huang** — board decision on return; any operational changes at NVIDIA under Colette Kress.
-- **Devin bots** — swyx's second-week report; adoption by other engineers; pricing/plan details.
-- **Anthropic IPO** — first post-IPO earnings signal; any S-1 follow-up analysis on compute commitments.
-- **bcherny/alexalbert__/karpathy** — all quiet 11–16+ days; watch for any return.
-- **rasbt** — end-of-year architecture roundup may land; constant-LR + checkpoint-averaging trend worth following.
-- **swyx** — formal verification piece + Linear $100M ARR study worth deeper follow-up.
-- **emollick** — GPT-6.2 Astra follow-up; any Primer adoption data; human+AI collaboration framing post-Riemann.
+- **Blog feeds blocked** — This session's network policy blocked all external blog feeds (simonwillison.net, latent.space, oneusefulthing.org, magazine.sebastianraschka.com, karpathy.bearblog.dev). WebSearch partially compensated. The user's Mac daily pull (via launchd) is the right long-term fix; alternatively the session network policy may need updating.
+- **Riemann proof** — Has Brian Conrad issued a verdict? Any peer review publication?
+- **Claude Ship** — GA timeline? Usage reports from Team/Enterprise?
+- **Gemini 4 Neon** — Community benchmark replication; has anyone made it their daily-driver?
+- **karpathy** — 23+ days silent; any sign of return?
+- **rasbt** — End-of-year architecture roundup expected; looped transformers + constant-LR + checkpoint averaging trend.
+- **emollick** — Follow up on Anthropic org-change paper; any GPT-6.2 Astra follow-up posts.
+- **levelsio** — AI spam blocklist update; will it scale to full X submission?
+- **Thanksgiving week (Nov 27)** — Lower output expected; Nov 26–30 partial coverage due to stale X stores; check if Mac daily pull resumed by Dec 7 run.
