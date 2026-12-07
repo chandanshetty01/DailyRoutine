@@ -1,8 +1,8 @@
 # ai-learning state
 
-**Last run:** 2026-11-30T00:00:00Z
-**Window:** 2026-11-23 → 2026-11-30
-**Next run:** 2026-12-07
+**Last run:** 2026-12-07T00:00:00Z
+**Window:** 2026-11-30 → 2026-12-07
+**Next run:** 2026-12-14
 
 ---
 
@@ -32,9 +32,6 @@
 - 2119884951550386671
 
 ### @simonw
-- simonwillison.net/2026/Oct/3/tools-in-wild/
-- simonwillison.net/2026/Oct/5/openai-math-proofs/
-- simonwillison.net/2026/Oct/5/google-deepmind-imagefx/
 - simonwillison.net/2026/Oct/12/
 - simonwillison.net/2026/Oct/15/anthropic-tells-investors/
 - simonwillison.net/2026/Oct/16/code-review/
@@ -63,6 +60,10 @@
 - simonwillison.net/2026/Nov/24/astra-historical-mystery/
 - simonwillison.net/2026/Nov/25/scott-aaronson/
 - simonwillison.net/2026/Nov/28/datasette-charts/
+- simonwillison.net/2026/Dec/1/ty/
+- simonwillison.net/2026/Dec/3/matthew-prince/
+- simonwillison.net/2026/Dec/5/lawrence-lessig/
+- simonwillison.net/2026/Dec/6/datasette-apps/
 
 ### @karpathy
 - 2109361546505966046
@@ -100,6 +101,7 @@
 - 2125245031842042301
 - 2125363024169222530
 - 2125620479461573034
+- oneusefulthing.org/p/the-organizational-ai-gap
 
 ### @swyx
 - latent.space/p/ainews-quasi-riemann-hypothesis-openai
@@ -124,6 +126,7 @@
 - latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/
 - 2125371136943022423
 - latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/
+- latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/
 
 ### @rasbt
 - 2108908657786355788
@@ -137,6 +140,8 @@
 - 2125245138641490324
 - 2125249956495953973
 - 2124876694830166515
+- sebastianraschka.com/blog/2026/algorithmic-secrets-in-llm-research.html
+- sebastianraschka.com/blog/2026/amazon-ergo-1-1t-architecture-notes.html
 
 ### @levelsio
 - 2109262337500705094
@@ -154,46 +159,49 @@
 - 2125144248962162798
 - 2125196511126737341
 - 2125592280505704637
+- 2129430174035030491
 
 ---
 
 ## Recurring themes (per person)
 
-- **bcherny** — Claude Code enterprise product features: Claude Ship (PR automation), MCP-bundled skills; active after a quiet spell; signaling a "close the loop" product push.
-- **_catwu** — At OpenAI Core Products; quiet since Nov 5; watch for agent UX announcements.
-- **alexalbert__** — Customer/field insights on Claude adoption; quiet since Nov 12.
-- **simonw** — Weekly productivity stats (194 Fable 5.2 co-authored commits in 2 weeks); LLM inflection points frame; Datasette toolchain (datasette-charts, datasette-agent iterating fast); code-driven illustrations thesis; math proof aftermath coverage.
-- **karpathy** — 23+ days silent as of Nov 30; last post Nov 7. Watch for return.
-- **emollick** — Anthropic org-change paper; enterprise field reports (2–3 person teams = dozens of people); Walmart/Amazon agent commerce split; AI labs-as-monopoly scenario floated; Riemann aftermath.
-- **swyx** — AINews dailies; Gemini 4 Neon analysis; "attention not tokens is the scarce resource" framing; coding data market; Jensen Huang reinstated (resolved open thread).
-- **rasbt** — Enterprise code ownership = model moat thesis; looped transformers trend (5 models in gallery); Thanksgiving week quiet.
-- **levelsio** — AI spam blocklist project (major ongoing story: user-ID blocking, $600/day cost, Grok 4.7 detection, DDOS attacks); Claude-generated native apps threshold crossed.
+- **bcherny** — Claude Code 2.1.x shipping fast (334–336 this week via release trackers); Claude Ship and MCP-bundled skills anchoring the product story; no verified first-party X post in Dec window.
+- **_catwu** — At OpenAI Core Products since Nov 5; 5+ weeks silent; watch for first agent UX announcements.
+- **alexalbert__** — Field insights on Claude adoption; 3+ weeks silent.
+- **simonw** — Datasette Advent series kicks off (daily Dec 1–24 feature releases); cryptography story curation (Anthropic HAWK + Cloudflare response); ty 1.0 coverage; still running daily link curation at high volume.
+- **karpathy** — 30+ days silent as of Dec 7; last post Nov 7. Watch for return.
+- **emollick** — Org-change is now the central frame: "Organizational AI Gap" is the new flagship essay; evidence-based enterprise adoption analysis; *Co-Existence* book out.
+- **swyx** — AINews dailies; "Bots are Hot" framing for coding-agent infra; PQC joint statement coverage; Amazon Ergo as open-weight milestone.
+- **rasbt** — Public pushback on "algorithmic secrets"; Amazon Ergo architecture analysis; now doing quick architecture notes on new model releases (new pattern emerging). End-of-year roundup still pending.
+- **levelsio** — AI spam blocklist story continuing: 60% of replies confirmed AI spam by X engineers; potential for platform-level integration; $600/day spend ongoing.
 
 ---
 
 ## Open threads to watch
 
-- **Riemann Hypothesis proof** — Brian Conrad review ongoing; Scott Aaronson called it "a whole new continent of mathematical truth"; swyx AINews: 20 AI-assisted proofs in November alone. Watch for formal peer review acceptance or rebuttal.
-- **Claude Ship** — Just launched in beta for Team/Enterprise; watch for GA timeline and feature additions.
-- **MCP-bundled skills** — Just launched (bcherny Nov 24); watch for ecosystem adoption by popular MCP servers.
-- **Gemini 4 Neon** — Beats Fable+Astra on LiveBench; watch for independent benchmark replication and community adoption reports.
-- **Jensen Huang reinstated at NVIDIA** — Resolved (Nov 23): board confirmed return; open-source CUDA thread still active; watch for NVIDIA governance/product announcements under restored leadership.
-- **Levelsio AI spam blocklist** — Ongoing; $600/day spend, DDOS attacks by spammers, Grok 4.7-based detection; will likely submit algorithm to X. Watch for platform-level adoption.
-- **Anthropic org-change paper** — Emollick highlighted Nov 24; watch for broader coverage and enterprise adoption implications.
-- **karpathy** — 23+ days silent; watch for a return post.
-- **rasbt's end-of-year architecture trends roundup** — Still expected; constant-LR + checkpoint averaging trend, looped transformers now a confirmed pattern.
-- **Cat Wu at OpenAI Core Products** — Still quiet; watch for first agent UX announcements.
+- **Riemann Hypothesis proof** — Brian Conrad review ongoing; 20+ AI-assisted proofs in November; watch for formal peer review acceptance or rebuttal.
+- **Claude Ship** — beta for Team/Enterprise; watch for GA timeline and feature additions.
+- **MCP-bundled skills** — launched Nov 24; watch for ecosystem adoption.
+- **Amazon Ergo** — just dropped Dec 1; watch for independent benchmark replications and community deployment reports; Kimi K3.1 Pro ahead now — will that hold?
+- **Anthropic HAWK cryptography papers** — theoretical finding, impractical compute requirements today; joint PQC statement from 8 companies issued; watch for formal peer review response and any practical implications.
+- **Cognition/Devin $78B** — just raised $3B; watch for product announcements and whether Devin performance improves to justify the valuation.
+- **Datasette Advent** — simonw running daily feature releases Dec 1–24; check for highest-signal integrations around Day 10–14.
+- **karpathy** — 30+ days silent; any sign of return?
+- **rasbt end-of-year architecture roundup** — still expected; looped transformers confirmed pattern; will Amazon Ergo appear in it?
+- **Levelsio spam blocklist** — will X adopt at platform level? algorithm submission pending.
+- **Cat Wu at OpenAI Core Products** — 5+ weeks silent; watch for first agent UX announcements.
 
 ---
 
-## Notes for next run (2026-12-07)
+## Notes for next run (2026-12-14)
 
-- **Blog feeds blocked** — This session's network policy blocked all external blog feeds (simonwillison.net, latent.space, oneusefulthing.org, magazine.sebastianraschka.com, karpathy.bearblog.dev). WebSearch partially compensated. The user's Mac daily pull (via launchd) is the right long-term fix; alternatively the session network policy may need updating.
-- **Riemann proof** — Has Brian Conrad issued a verdict? Any peer review publication?
-- **Claude Ship** — GA timeline? Usage reports from Team/Enterprise?
-- **Gemini 4 Neon** — Community benchmark replication; has anyone made it their daily-driver?
-- **karpathy** — 23+ days silent; any sign of return?
-- **rasbt** — End-of-year architecture roundup expected; looped transformers + constant-LR + checkpoint averaging trend.
-- **emollick** — Follow up on Anthropic org-change paper; any GPT-6.2 Astra follow-up posts.
-- **levelsio** — AI spam blocklist update; will it scale to full X submission?
-- **Thanksgiving week (Nov 27)** — Lower output expected; Nov 26–30 partial coverage due to stale X stores; check if Mac daily pull resumed by Dec 7 run.
+- **Blog feeds blocked** — session network policy blocks all external blog feeds (simonwillison.net, latent.space, oneusefulthing.org, magazine.sebastianraschka.com, karpathy.bearblog.dev); raw stores stale since Nov 26 (Mac launchd pull has been off 11+ days). WebSearch fallback worked but with less coverage. The user's Mac daily pull (via launchd) is the right long-term fix.
+- **Amazon Ergo** — has it picked up community adoption? Independent benchmark replications vs. Amazon's own tests? Watch Artificial Analysis for updated rankings.
+- **Anthropic HAWK papers** — formal peer review response? Any practical break of HAWK-based systems?
+- **Cognition/Devin** — $78B post-raise; watch for product announcements.
+- **karpathy** — 30+ days silent; any return?
+- **rasbt** — End-of-year architecture roundup expected; looped transformers + constant-LR + checkpoint averaging trend; Amazon Ergo will likely feature.
+- **bcherny** — Claude Code 2.1.334–336 shipped this week but no first-party X post confirmed; check for bcherny Dec post on new features (Claude Ship GA, Hooks v2, MCP adoption stats?).
+- **Datasette Advent** — simonw running daily through Dec 24; check Days 7–14 for high-signal features (AI-native integrations most likely).
+- **emollick** — "Organizational AI Gap" published; has it generated broader enterprise coverage or sparked a response from other researchers? Any X threads on it?
+- **Gemini 4 Neon** — community benchmark replication from last week's digest; has anyone made it their daily-driver?
