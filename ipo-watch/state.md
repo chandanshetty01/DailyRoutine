@@ -3,17 +3,17 @@
 The routine reads this on start and rewrites it before exit.
 
 ## Last run
-2026-12-07T00:00:00Z (two-hundred-and-eleventh run — Monday December 7, 2026; trading day; CBRS Day 144 Dec 7 close unconfirmed (last confirmed Dec 4 $105.36 −17.71%); TSLA Dec 7 close unconfirmed (last confirmed Dec 4 $410.65 −3.32%); ANT Day 13 Dec 7 close unconfirmed (last confirmed Dec 4 ~$126.00 +4.1%); SPCX Dec 4 close ~$132.01 approximately confirmed (−4.85%); ANT Nasdaq-100 Dec 21 CONFIRMED NEW; Nscale IPO CONFIRMED DELAYED 2027 (Bloomberg Dec 3); NVDA probe scope broadened + S&P credit watch; TESLA 8-K filed Dec 4 vote results only; FOMC starts Tuesday Dec 8; Dec 7→8 predictions logged: CBRS $96–$115 / TSLA $400–$421)
+2026-12-08T00:00:00Z (two-hundred-and-twelfth run — Tuesday December 8, 2026; trading day; CBRS Day 145; TSLA-SPCX MERGER TERMINATED DEC 7 (8-K; "unable to agree on valuation"); TSLA Dec 7 close CONFIRMED $368.12 (−10.36%); CBRS Dec 7 close CONFIRMED $98.28 (−6.72%; BROKE BELOW ~50× P/S FLOOR ~$105 TO ~47.1×); NVDA Dec 7 CONFIRMED $130.87 (−5.72%; 4th consecutive decline); ANT Day 14 Dec 7 unconfirmed; SPCX BLOCK EXPIRY TODAY (Dec 8) after close: 797.6M shares, float to 40%; FOMC FIRST DAY TODAY; rate decision Wednesday Dec 9 2pm ET; ~93% odds 25bp hike; Dec 8→9 predictions logged: CBRS $89–$107 / TSLA $359–$377)
 
 ## Tracked private companies
 | Company | Latest known IPO status | Source | Last checked |
 |---|---|---|---|
 | OpenAI | ~2027 target; confidential S-1 Jun 8; public S-1 not filed; ~$852B–$1.25T val; JPMorgan partnership (Nov 2026); CFO: "will go public in 2027"; **Q4 annualized revenue ~$50B (~20% miss vs internal target, WSJ Dec 4)**; no update Dec 7 | _trendingtopics.eu (search-confirmed Dec 4)_ | 2026-12-07 |
-| Anthropic | **NOW PUBLIC — NASDAQ: ANT; DAY 13 DEC 7; DEC 7 CLOSE UNCONFIRMED; DEC 4 CLOSE ~$126.00 CONFIRMED (+4.1%; RESILIENT AMID TECH SELLOFF; NASDAQ −2.37%); DEC 3 CLOSE $121.04 CONFIRMED (+8.28%; POST-IPO ATH); IPO PRICE $83; DEBUT THU NOV 19, 2026; DAY 1 CLOSE $97.17 (+17%); RUSSELL US DEC 11 CLOSE (EFFECTIVE DEC 14; OFFICIALLY CONFIRMED BY FTSE RUSSELL) · NASDAQ-100 DEC 21 (CONFIRMED NEW — NASDAQ OFFICIAL PRESS RELEASE DEC 3; VIA FAST ENTRY RULE; JPMORGAN EST. ~$12.7B INDEX BUYING) · FTSE GLOBAL DEC 21; DEC 15 UNLOCK 303M SHARES (CEOECONOMY; UNVERIFIED EDGAR); QUIET PERIOD ~DEC 23-24; CANACCORD BUY $135 + OPPENHEIMER OUTPERFORM $150 + MELIUS $155 + NEEDHAM $150** | _nasdaq.com (search-confirmed Dec 7)_ | 2026-12-07 |
-| SpaceX | PUBLIC as of June 12, 2026. NASDAQ: SPCX. IPO price $135/share; Day 1 close $161.11; ATH intraday $225.64 (Day 5); all-time closing low $107.01 (July 28); **DEC 4 CLOSE ~$132.01 APPROXIMATELY CONFIRMED (financefeeds.com; −4.85% FROM $138.74 DEC 3; ~2.2% BELOW $135 IPO PRICE); DEC 8 BLOCK EXPIRY CONFIRMED (REUTERS/HERALD CORP; TUESDAY DEC 8): FLOAT RISES TO 40% OF TOTAL (REMAINING 60% INCLUDING MUSK STAKE TRADABLE MID-2027); TSLA-SPCX MERGER COMMITTEES ACTIVE; TESLA 8-K FILED DEC 4 — VOTE RESULTS ONLY; DENHOLM (TESLA): "NO GUARANTEE"; BLOOMBERG STILL "POSSIBLY DECEMBER"; MERGER TALKS "AIMING FOR CHRISTMAS" (CNBC)** | _financefeeds.com; biz.heraldcorp.com (search-confirmed)_ | 2026-12-07 |
+| Anthropic | **NOW PUBLIC — NASDAQ: ANT; DAY 14 DEC 8; DEC 7–8 UNCONFIRMED; DEC 4 CLOSE ~$126.00 CONFIRMED (+4.1%; RESILIENT AMID TECH SELLOFF); IPO PRICE $83; DEBUT THU NOV 19, 2026; DAY 1 CLOSE $97.17 (+17%); RUSSELL US DEC 11 CLOSE (EFFECTIVE DEC 14; OFFICIALLY CONFIRMED BY FTSE RUSSELL) · NASDAQ-100 DEC 21 (CONFIRMED — NASDAQ OFFICIAL PRESS RELEASE DEC 3; VIA FAST ENTRY RULE; JPMORGAN EST. ~$12.7B INDEX BUYING) · FTSE GLOBAL DEC 21; DEC 15 UNLOCK 303M SHARES (CEOECONOMY; UNVERIFIED EDGAR); QUIET PERIOD ~DEC 23-24** | _nasdaq.com; research.ftserussell.com (search-confirmed Dec 8)_ | 2026-12-08 |
+| SpaceX | PUBLIC as of June 12, 2026. NASDAQ: SPCX. IPO price $135/share; Day 1 close $161.11; ATH intraday $225.64 (Day 5); all-time closing low $107.01 (July 28); DEC 4 CLOSE ~$132.01 (approximately confirmed); DEC 7 CLOSE ~$128–131 EST. (sources conflict); **TESLA-SPCX MERGER TERMINATED DEC 7 VIA 8-K — "UNABLE TO AGREE ON THE TERMS, INCLUDING VALUATION"; BOTH SPECIAL COMMITTEES DISSOLVED; MERGER BINARY REMOVED**; **DEC 8 BLOCK EXPIRY TODAY: 797.6M SHARES UNLOCK AFTER CLOSE; FLOAT RISES TO 40%; MUSK STAKE LOCKED UNTIL MID-2027** | _bloomberg.com; tradingkey.com (search-confirmed Dec 8)_ | 2026-12-08 |
 | Databricks | **~H2 2027 IPO** — $225B valuation round in talks (WSJ Nov 24, up 18% from $190B Aug 2026 round); ARR >$7B run-rate (+80% YoY); CEO: "2026 terrible year to go public"; no IPO date; no update Dec 7 | _thenextweb.com (prior runs)_ | 2026-12-04 |
 | Mistral | **CONFIRMED CLOSED: €3B at $24B valuation (Sep 8, 2026)**; Samsung + PSG Equity + Scaleup Europe co-led; CEO: "wants IPO"; no timeline | _prior runs_ | 2026-10-30 |
-| Cerebras | PUBLIC as of May 14, 2026. NASDAQ: CBRS. IPO price $185/share; Day 1 close $311.07 (+68%); **DAY 144 DEC 7; DEC 7 CLOSE UNCONFIRMED; LAST CONFIRMED DEC 4 $105.36 (−17.71% FROM $128.03; OPENAI Q4 REV MISS PRIMARY CATALYST); AT ~50× TRAILING P/S FLOOR (~$105); DEC 1 NVIDIA DEAL INSIDERS SOLD ~$22M POST-DEAL; ATL $81.71 (NOV 5); LOCKUP FULLY EXPIRED; DEC 7→8 PREDICTION LOGGED: $96–$115** | _marketscreener.com (search-confirmed Dec 4)_ | 2026-12-07 |
+| Cerebras | PUBLIC as of May 14, 2026. NASDAQ: CBRS. IPO price $185/share; Day 1 close $311.07 (+68%); **DAY 145 DEC 8; DEC 7 CLOSE CONFIRMED $98.28 (−6.72%; BROKE BELOW ~50× P/S FLOOR ~$105 TO ~47.1× TRAILING P/S); ATL $81.71 (NOV 5; +20.3% ABOVE ATL); FOMC DECISION DAY TOMORROW (DEC 9 2PM ET; ~93% 25BP HIKE); DEC 8→9 PREDICTION LOGGED: $89–$107** | _finance.yahoo.com (search-confirmed Dec 8)_ | 2026-12-08 |
 
 ## AI / quantum IPOs filed or upcoming
 | Company | Sector | Status | Expected Date | Ticker | Source |
@@ -39,28 +39,28 @@ The routine reads this on start and rewrites it before exit.
 _Prior completed (outside 30-day window): Iambic IAM Oct 15; Horizon Quantum HQ Mar 20 SPAC; Xanadu XNDU Mar 27 SPAC; Infleqtion INFQ Feb 17._
 
 ## 30-day rolling watch items
-1. **ANT NASDAQ-100 DEC 21 CONFIRMED NEW (NASDAQ OFFICIAL PRESS RELEASE DEC 3; FAST ENTRY RULE); JPMORGAN EST. ~$12.7B INDEX BUYING; COINCIDES WITH FTSE GLOBAL DEC 21 — DUAL REBALANCING EVENT; RUSSELL US DEC 11 CLOSE (3 TRADING DAYS); DEC 15 UNLOCK 303M SHARES; QUIET PERIOD ~DEC 23-24; DEC 4 CLOSE ~$126.00 (+4.1%; RESILIENT AMID TECH SELLOFF)**:  Fourth demand wave; Nasdaq-100 and FTSE Global rebalancing coincide on Dec 21, creating simultaneous institutional buying. Dec 11 Russell inclusion adds pre-wave demand. Watch Dec 15 unlock (supply) sandwiched between demand waves. UPDATED 2026-12-07.
-2. **TSLA-SPCX MERGER: TESLA 8-K FILED DEC 4 — VOTE RESULTS ONLY (NO MERGER LANGUAGE); DENHOLM: "NO GUARANTEE"; MERGER TALKS "AIMING FOR CHRISTMAS" (CNBC); BLOOMBERG STILL "POSSIBLY DECEMBER OR 2027"; DEC 8 SPCX BLOCK EXPIRY (TUESDAY DEC 8; FLOAT TO 40%); NEXT MERGER DISCLOSURE TRIGGER UNCLEAR**: Dec 8 SPCX supply increase could weaken the SPCX merger price anchor; no merger update expected from Dec 8 SEC filings alone. UPDATED 2026-12-07.
-3. **CBRS OPENAI CONCENTRATION RISK ELEVATED: DEC 4 CLOSE $105.36 (−17.71%; AT ~50× P/S FLOOR ~$105); OPENAI Q4 ANNUALIZED REV ~$50B (~20% MISS VS INTERNAL ~$60B TARGET); OPENAI IS ~34% OF CBRS Q3 REVENUE; $20B MRA TAKE-OR-PAY MAY LIMIT DIRECT IMPACT; DEC 7→8 PREDICTION LOGGED: $96–$115**: FOMC first day Dec 8 adds macro headwind; watch for CBRS IR response to OpenAI revenue report. UPDATED 2026-12-07.
-4. **FOMC DEC 8-9 (TUE-WED; ANNOUNCEMENT 2PM ET WED DEC 9; FOMC STARTS TOMORROW DEC 8): RATE HIKE ODDS ~93% (CME FEDWATCH POST-NFP; TWO CONSECUTIVE ABOVE-CONSENSUS PCE); NFP NOV −6K FAILED TO SHIFT ODDS**: Near-certain December hike; pressures high-multiple growth names (CBRS ~50× trailing P/S, ANT especially after Russell-driven run-up and ahead of Nasdaq-100 Dec 21 inclusion). UPDATED 2026-12-07.
-5. **SPCX DEC 8 BLOCK EXPIRY CONFIRMED (REUTERS/HERALD CORP; TUESDAY DEC 8): FLOAT RISES TO 40% OF TOTAL; REMAINING 60% (INCLUDING MUSK STAKE) TRADABLE MID-2027; COINCIDES WITH FOMC FIRST DAY DEC 8-9; SPCX AT ~$132.01 DEC 4 (~2.2% BELOW $135 IPO PRICE)**: Dec 8 is dual-headwind day for SPCX: supply increase + rate hike pressure. First lockup (Aug Day 60) saw SPCX close +6% — atypical pattern; merger binary may again override supply pressure. UPDATED 2026-12-07.
-6. **NVDA 10-Q DELAYED DEC 4 (FIRST MISSED SEC DEADLINE SINCE 2006): PROBE SCOPE BROADENED DEC 7 — HUANG REPORTEDLY FAILED TO DISCLOSE RELATIONSHIPS TO BOARD; S&P GLOBAL RATINGS PUT NVDA ON CREDIT WATCH FOR DOWNGRADE; "MORE MATTERS MAY COME TO LIGHT" PER FILING; ALSO INVESTIGATING AJAY PURI + 2 MORE MATTERS; 10-Q DUE BY ~WED DEC 9; NVDA −7.81% ON DEC 4; SEC PROBE (NOV 20) ONGOING**: Governance risk now at multi-tier level (CEO conduct + credit rating + material weakness); 10-Q disclosures expected before Dec 9 close — read for broader probe scope, export-control findings, credit-rating risk. UPDATED 2026-12-07.
-7. **QNT QUANTINUUM LOCKUP EXPIRED DEC 1–2 (CONFIRMED); POST-LOCKUP PRICE ~$33–35 (DOWN ~44–45% FROM $60 IPO; 52W RANGE ~$27.11–$86.79); NEXT EARNINGS FEB 4, 2027; INTEL-CLASSIQ ACQUISITION (~$2.3B) CLOSE H1 2027**: Supply event live; next earnings Feb 4. CARRIED 2026-12-07.
-8. **NSCALE: IPO CONFIRMED DELAYED TO 2027 (BLOOMBERG DEC 3); MARCH 2027 TARGET; INVESTOR BIDS $16–19B VS. $30B+ COMPANY TARGET; $1.69B NINE-MONTH LOSS; MICROSOFT EXITED UK + OPTED AGAINST EXPANDING TEXAS DEAL; ONLY 50K OF 461K GPUS DEPLOYED**: Status changed from "AT RISK / 2027 possible" to confirmed delay. Watch for new financing round announcement. UPDATED 2026-12-07.
-9. **CBRS FORECAST ACCURACY (30D): OVERALL 60% (55 FORMALLY EVALUATED). DEC 5→7 ACTUAL CLOSE UNCONFIRMED (YFINANCE BLOCKED); DEC 7→8 LOGGED: CBRS $96–$115 / TSLA $400–$421 (realized_vol). DEC 4 CONFIRMS: CBRS $105.36 (−17.71%; MISSED $110–$135 PREDICTION); TSLA $410.65 (−3.32%; NARROW MISS $412–$437 — $1.35 BELOW LOWER BAND).**: Formal eval of Dec 5→7 pending yfinance availability. UPDATED 2026-12-07.
-10. **OPENAI Q4 REV MISS DEC 4 (WSJ): ANNUALIZED ~$50B VS ~$60B INTERNAL TARGET (−20%); CBRS IS ~34% OPENAI Q3 REVENUE; $20B MRA TAKE-OR-PAY STRUCTURE MAY BUFFER; SMCI −6% DELL −4% NVDA FURTHER IMPACTED; NASDAQ −2.37% S&P −1.47% ON DEC 4**: Watch for CBRS IR response or filing clarifying OpenAI contractual protections; watch OpenAI guidance updates. CARRIED 2026-12-07.
+1. **ANT INDEX CASCADE: RUSSELL US DEC 11 CLOSE (THIS FRIDAY; EFFECTIVE DEC 14; CONFIRMED) · DEC 15 UNLOCK 303M SHARES (TUESDAY) · NASDAQ-100 DEC 21 (CONFIRMED; JPMORGAN ~$12.7B INDEX BUYING; COINCIDES WITH FTSE GLOBAL DEC 21) · QUIET PERIOD ~DEC 23-24; DEC 4 CLOSE ~$126.00; DEC 7-8 UNCONFIRMED**: Russell demand wave (Fri Dec 11) → unlock supply event (Tue Dec 15) → Nasdaq-100+FTSE dual rebalancing (Mon Dec 21). FOMC (Dec 9) is first macro pressure before the cascade. UPDATED 2026-12-08.
+2. **TSLA-SPCX MERGER TERMINATED DEC 7 (8-K; "UNABLE TO AGREE ON THE TERMS, INCLUDING VALUATION"; BOTH COMMITTEES DISSOLVED): TSLA −10.36% TO $368.12 (WORST SESSION SINCE JULY 23); SPCX ~$128–131 EST. (DEC 7); TSLA NOW PURE-PLAY EV+FSD AT ~337× TRAILING P/E**: Merger binary completely removed. Tesla now trades on standalone fundamentals; 200d MA ~$387 is resistance. Watch SPCX block expiry (TODAY Dec 8) with no merger buffer. UPDATED 2026-12-08.
+3. **CBRS BROKE BELOW ~50× TRAILING P/S FLOOR: DEC 7 $98.28 (−6.72%; ~47.1× TRAILING P/S VS. FLOOR ~$105 / ~50×); DEC 8→9 PREDICTION LOGGED: $89–$107 (FOMC SKEW); OPENAI CONCENTRATION RISK (~34% Q3 REV) UNCHANGED**: New lower support zone below 50× P/S; FOMC decision tomorrow (Dec 9 2pm ET) is acute near-term pressure. No CBRS IR response to OpenAI revenue miss found. UPDATED 2026-12-08.
+4. **FOMC DECISION DAY TOMORROW (WEDNESDAY DEC 9 2PM ET; ~93% ODDS 25BP HIKE; CME FEDWATCH); FOMC STARTED TODAY (DEC 8)**: Near-certain December hike; pressures high-multiple growth names (CBRS ~47× trailing P/S, ANT ahead of Russell inclusion and Nasdaq-100 Dec 21). UPDATED 2026-12-08.
+5. **SPCX BLOCK EXPIRY TODAY (DEC 8) AFTER CLOSE: 797.6M SHARES UNLOCK; FLOAT RISES TO 40%; MUSK STAKE LOCKED UNTIL MID-2027; MERGER BUFFER REMOVED**: Dual headwind: supply increase + no merger floor. First lockup (Aug Day 60) saw SPCX +6% — atypical; that merger premium is now gone. UPDATED 2026-12-08.
+6. **NVDA 10-Q DUE TOMORROW (DEC 9): PROBE SCOPE BROADENED DEC 7 — HUANG FAILED TO DISCLOSE RELATIONSHIPS TO BOARD; S&P CREDIT WATCH ACTIVE; "MORE MATTERS MAY COME TO LIGHT"; NVDA DEC 7 $130.87 (−5.72%; 4TH CONSECUTIVE DECLINE; ~−26% OVER 4 SESSIONS)**: Read 10-Q when available Dec 9 — probe scope, export-control, credit-watch language. NVDA is lead AI chip indicator; continued decline pressures sector multiples. UPDATED 2026-12-08.
+7. **QNT QUANTINUUM LOCKUP EXPIRED DEC 1–2 (CONFIRMED); POST-LOCKUP PRICE ~$33–35 (DOWN ~44–45% FROM $60 IPO; 52W RANGE ~$27.11–$86.79); NEXT EARNINGS FEB 4, 2027**: Supply event live; next earnings Feb 4. CARRIED 2026-12-08.
+8. **NSCALE: IPO CONFIRMED DELAYED TO 2027 (BLOOMBERG DEC 3); MARCH 2027 TARGET; INVESTOR BIDS $16–19B VS. $30B+ COMPANY TARGET; $1.69B NINE-MONTH LOSS**: Watch for new financing round announcement. CARRIED 2026-12-08.
+9. **FORECAST ACCURACY (30D): 0 FORMALLY EVALUATED (YFINANCE BLOCKED NETWORK-WIDE). MANUAL CHECK DEC 5→7: CBRS HIT ($98.28 IN $96–$115) · TSLA MISS ($368.12 VS $400–$421; MERGER COLLAPSE DROVE −8.0% MISS). DEC 8→9 LOGGED: CBRS $89–$107 / TSLA $359–$377 (realized_vol; FOMC skew)**: Formal eval of all predictions pending yfinance availability. UPDATED 2026-12-08.
+10. **OPENAI Q4 REV MISS (WSJ DEC 4): ANNUALIZED ~$50B VS ~$60B INTERNAL TARGET (−20%); CBRS ~34% Q3 REV FROM OPENAI; $20B MRA TAKE-OR-PAY STRUCTURE MAY BUFFER; CFO: "WILL GO PUBLIC IN 2027"**: Watch for CBRS IR response or filing clarifying OpenAI contractual protections. CARRIED 2026-12-08.
 
 ## Notes for next run
-- **NEXT TRADING SESSION: TUESDAY DEC 8 (DAY 145 CBRS; DAY 14 ANT; FOMC FIRST DAY + SPCX BLOCK EXPIRY)**
-- **DEC 7 CLOSES UNCONFIRMED**: yfinance blocked; web searches returning Dec 4 as most recent confirmed close. Need confirmation in next run.
-- **DEC 4 CLOSES CONFIRMED**: CBRS $105.36 (−17.71%) · TSLA $410.65 (−3.32%) · ANT ~$126.00 (+4.1%) · SPCX ~$132.01 (approximately confirmed; −4.85%)
-- **FOMC DEC 8-9 (FOMC STARTS TOMORROW DEC 8)**: Rate hike odds ~93% (25bp); near-certain after sticky inflation overrides weak NFP; announcement Wednesday Dec 9 at 2pm ET
-- **NVDA 10-Q DUE BY ~WEDNESDAY DEC 9**: Read when available; check Huang probe scope (relationships disclosure failure + Puri + 2 more matters), S&P credit watch, export-control findings
-- **SPCX DEC 8 BLOCK EXPIRY (TUESDAY DEC 8)**: Float rises to 40%; first lockup expiry (Aug 2026) saw SPCX close +6% — monitor whether merger binary reverses typical supply pressure; SPCX at ~$132.01 (Dec 4), ~2.2% below $135 IPO price
-- **ANT RUSSELL US DEC 11 CLOSE (3 TRADING DAYS FROM DEC 7)**: CONFIRMED by FTSE Russell; effective Dec 14. Dec 15 unlock 303M shares follows.
-- **ANT NASDAQ-100 DEC 21 (CONFIRMED NEW)**: Via Fast Entry rule (Nasdaq official press release Dec 3); coincides with FTSE Global Dec 21; JPMorgan ~$12.7B index buying est.
-- **TESLA-SPCX MERGER**: 8-K filed Dec 4 (vote results only); no merger update; merger talks "aiming for Christmas" per CNBC; Denholm "no guarantee"; next disclosure trigger unclear
-- **FORECAST AUDIT**: Dec 7→8 predictions logged: CBRS $96–$115, TSLA $400–$421 (realized_vol); skew: FOMC first day Dec 8 + SPCX block expiry. Dec 5→7 formal eval pending yfinance. Rolling 30d (formal): overall 60% (55 total). yfinance blocked for formal eval.
+- **NEXT TRADING SESSION: WEDNESDAY DEC 9 (DAY 146 CBRS; DAY 15 ANT; FOMC DECISION DAY + NVDA 10-Q DUE)**
+- **DEC 7 CLOSES CONFIRMED**: CBRS $98.28 (−6.72%) · TSLA $368.12 (−10.36%; merger termination) · NVDA $130.87 (−5.72%) · ANT Dec 7 unconfirmed · SPCX Dec 7 ~$128–131 est.
+- **DEC 8 CLOSES NOT YET CONFIRMED**: Session ran during market hours; check in next run.
+- **FOMC DECISION DAY TOMORROW (WEDNESDAY DEC 9 AT 2PM ET)**: ~93% odds 25bp hike; check for actual decision and statement language re inflation path.
+- **NVDA 10-Q DUE DEC 9**: Read when available; check Huang probe scope (relationships disclosure + Puri + "more matters"), S&P credit watch, export-control findings.
+- **SPCX BLOCK EXPIRY TODAY (DEC 8) AFTER CLOSE**: 797.6M shares; float to 40%; merger buffer removed; check SPCX Dec 8 and Dec 9 close for supply pressure signal.
+- **ANT RUSSELL US INCLUSION THIS FRIDAY (DEC 11 CLOSE; EFFECTIVE DEC 14)**: Monitor for pre-inclusion price action. Dec 15 unlock 303M shares follows.
+- **ANT NASDAQ-100 DEC 21 (CONFIRMED)**: Via Fast Entry rule; coincides with FTSE Global Dec 21; JPMorgan ~$12.7B index buying est.
+- **TSLA-SPCX MERGER TERMINATED**: 8-K filed Dec 7; "unable to agree on valuation"; TSLA now pure-play EV+FSD at ~337× trailing P/E; evaluate standalone growth implied at current price.
+- **FORECAST AUDIT**: Dec 8→9 predictions logged: CBRS $89–$107, TSLA $359–$377 (realized_vol; FOMC skew). Manual check Dec 5→7: CBRS HIT, TSLA MISS. yfinance blocked for formal eval.
 
 ## Buying Window Tracker — anchor data (do not modify lightly)
 
@@ -214,7 +214,8 @@ These are historical anchors used by the Buying Window Tracker section.
 - **Day 141 close:** $122.29 CONFIRMED (December 2, 2026; +4.7% continuation)
 - **Day 142 close:** $128.03 CONFIRMED (December 3, 2026; +4.7% sector AI/semiconductor bounce; no CBRS-specific catalyst)
 - **Day 143 close:** $105.36 CONFIRMED (December 4, 2026; −17.71%; OpenAI Q4 rev miss primary catalyst; biggest single-session decline in recent months; Dec 1 Nvidia deal insiders sold ~$22M)
-- **Day 144 close:** UNCONFIRMED (December 7, 2026; yfinance blocked; no web search confirmation available; Dec 4 $105.36 remains last confirmed close)
+- **Day 144 close:** $98.28 CONFIRMED (December 7, 2026; −6.72%; AI chip sector selloff; BROKE BELOW ~50× P/S FLOOR ~$105 TO ~47.1× TRAILING P/S; finance.yahoo.com search-confirmed)
+- **Day 145 close:** UNCONFIRMED (December 8, 2026; session ran during market hours)
 - **52w low (closing):** $81.71 CONFIRMED (November 5, 2026 — ALL-TIME CLOSING LOW); **all-time intraday low: $77.84 (November 5, 2026)**; ATH intraday: $386.34 (Day 1)
 - **Shares offered:** 30M Class A
 - **IPO gross proceeds:** $5.55B
@@ -226,32 +227,33 @@ These are historical anchors used by the Buying Window Tracker section.
 - **Notable contracts:** $10B OpenAI MRA Jan 2026; Amazon AWS May 2026; $24.6B total backlog; OpenAI 750MW >$20B deal (Jun 23); AWS multi-year (Jun 23); European 200MW (Jul 9); CS-4 unveiled Aug 18; ORACLE OCI PARTNERSHIP OCT 27; CULPER RESEARCH SHORT REPORT OCT 28; FELDMAN REBUTTAL NOV 5; MICROSOFT CLOUD DEAL (signed Oct 2026; announced Nov 12; revenue Q1 2027); CS-5 READIED FOR 2027; MANAGEMENT TARGETS 3× REVENUE IN 2027 (~$2.85B); **MULTIYEAR NVIDIA INFERENCE PARTNERSHIP (DEC 1): GB300 NVL72 FOR PROMPTS + CS-3 FOR TOKENS; BARCLAYS UPGRADES; AMAZON TRAINIUM3SR UNVEILED SAME DAY (RIVAL); INSIDERS SOLD ~$22M POST-NVIDIA DEAL (DEC 1 FORM 4s)**; **OPENAI Q4 REV MISS DEC 4: ANNUALIZED ~$50B VS ~$60B TARGET; CBRS ~34% Q3 REV FROM OPENAI**
 - **Analyst coverage:** Wedbush $190 Outperform; UBS $250 Buy; TD Cowen $175; Needham $300; Rosenblatt $300; Freedom Capital $209; Jefferies Outperform; Mizuho $240 (cut from $300, Nov 13); Citi Buy $320; MS Overweight PT $178 (cut from $279); **Barclays: bear case buried post-Nvidia deal (Dec 2)**; 11 analysts Buy avg PT $222 (Dec 3)
 - **Securities investigations (ACTIVE):** Pomerantz, Bronstein Gewirtz, Kaplan Fox, Schall Law, Glancy Prongay, Block & Leviton
-- **Market cap est. at $105.36 (Dec 4 close):** ~$25.7B
-- **Trailing P/S est. at $105.36:** ~50.4× | **50× floor: ~$105 (essentially at current price)** | **Fwd P/S est.:** ~27.1×
+- **Market cap est. at $98.28 (Dec 7 close):** ~$24.0B
+- **Trailing P/S est. at $98.28:** ~47.1× | **50× floor: ~$105 (BROKEN Dec 7; CBRS now below floor)** | **Fwd P/S est.:** ~25.3×
 - **Reference price zones (trailing P/S):** 50× → ~$105 · 70× → ~$147 · 100× → ~$209 · 150× → ~$314 · 200× → ~$418
 - **Historical analogs:** ARM (−17% by wk 4), KVYO (−22% by mo 1), RDDT (−24% by wk 3), CRWV (−12% by wk 1)
 - **Forecast accuracy (last updated Dec 7):**
-  - Dec 3 → Dec 4: CBRS $110–$135 LOGGED → actual $105.36 ✗ (missed; $4.64 below lower band; informal, yfinance pending)
-  - Dec 5 → Dec 7: CBRS $96–$115 LOGGED (realized_vol ~9%; skew: FOMC eve, NVDA 10-Q) → Dec 7 actual UNCONFIRMED (formal eval pending)
-  - Dec 7 → Dec 8: CBRS $96–$115 LOGGED (realized_vol ~9%; skew: FOMC first day Tue Dec 8 + SPCX block expiry 797.6M shares)
+  - Dec 3 → Dec 4: CBRS $110–$135 LOGGED → actual $105.36 ✗ (missed; $4.64 below lower band; informal)
+  - Dec 5 → Dec 7: CBRS $96–$115 LOGGED → actual $98.28 ✓ HIT (12% into band from low end; manual eval)
+  - Dec 8 → Dec 9: CBRS $89–$107 LOGGED (realized_vol ~9%; skew: FOMC decision day Wed Dec 9 + post-merger selloff)
   - 30d formal stats (forecast_audit.py, 55 evaluated): CBRS 100% hit (1 sample; insufficient calibration) | TSLA 0% hit (1 sample; insufficient calibration) | overall 60%
 
 ### TSLA — Tesla, Inc.
 - **Classification:** Mature public (NASDAQ since 2010-06-29). Use 52w low/high/200d MA.
 - **52-week range:** ~$297.38 (52w closing low; intraday $297.82 July 30) – $498.83 (52w high; Dec 22, 2025)
 - **200d MA:** ~$387
-- **Dec 4 close:** $410.65 CONFIRMED (MarketBeat/marketalleys.com; −3.32% from $424.76 Dec 3)
-- **Dec 7 close:** UNCONFIRMED (yfinance blocked; no web search confirmation available)
+- **Dec 4 close:** $410.65 CONFIRMED (−3.32% from $424.76 Dec 3)
+- **Dec 7 close:** $368.12 CONFIRMED (−10.36%; $42.53 drop; WORST SESSION SINCE JULY 23; TESLA-SPACEX MERGER TERMINATED VIA 8-K; unusualwhales.com search-confirmed)
+- **Dec 8 close:** UNCONFIRMED (session ran during market hours)
 - **Q3 2026 EARNINGS (AMC OCT 21):** Non-GAAP EPS $0.48 (beat $0.45); revenue $28.05B; FSD subs 1.74M (+67% YoY); FCF $1.53B
-- **TESLA-SPACEX MERGER:** 5-director special committees active; Morgan Stanley + Goldman advising SpaceX; Evercore advising Tesla; **TESLA 8-K FILED DEC 4 — VOTE RESULTS ONLY (EARLIER THAN EXPECTED DEC 9 DEADLINE); NO MERGER LANGUAGE; NO SPACEX DEAL DISCLOSED**; Denholm: "we have not yet reached agreement and we cannot guarantee that we will"; CNBC: merger talks "aiming for Christmas"; Bloomberg: "possibly December or 2027"; merger not on Dec 3 ballot; Musk approval requires 50% of ALL outstanding TSLA shares; Deepwater analyst: 90% odds, H1 2027
+- **TESLA-SPACEX MERGER: TERMINATED DEC 7 (8-K)** — "unable to agree on the terms, including valuation"; both special committees dissolved; Morgan Stanley + Goldman (SpaceX) + Evercore (Tesla) mandates ended; Tesla now pure-play EV+FSD; merger binary completely removed
 - **FSD V15:** Launched for early access owners November 22-23, 2026
 - **MUSK TERAFAB $20B AI-CHIP JOINT VENTURE (TESLA/SPACEX/XAI):** Announced Nov 11
 - **EU FSD DECEMBER TCMV VOTE CONFIRMED (GERMANY)**
-- **Trailing P/E at $410.65:** ~376.7× (est. FY2025 EPS ~$1.09) | **Forward P/E:** ~221.9× (~$1.85 FY2026 consensus)
+- **Trailing P/E at $368.12 (Dec 7 close):** ~337.7× (est. FY2025 EPS ~$1.09) | **Forward P/E:** ~199.0× (~$1.85 FY2026 consensus) | **200d MA ~$387; TSLA now −4.9% below 200d MA**
 - **Forecast accuracy (last updated Dec 7):**
   - Dec 3 → Dec 4: TSLA $412–$437 LOGGED → actual $410.65 ✗ (narrow miss; $1.35 below lower band / 0.33%; informal, yfinance pending)
-  - Dec 5 → Dec 7: TSLA $400–$421 LOGGED (realized_vol ~2.5%; skew: FOMC eve, SPCX block expiry Tue) → Dec 7 actual UNCONFIRMED (formal eval pending)
-  - Dec 7 → Dec 8: TSLA $400–$421 LOGGED (realized_vol ~2.5%; skew: FOMC first day Tue Dec 8 + SPCX block expiry merger binary)
+  - Dec 5 → Dec 7: TSLA $400–$421 LOGGED → actual $368.12 ✗ MISS ($31.88 below lower band; 8.0% miss; merger collapse drove miss; manual eval)
+  - Dec 8 → Dec 9: TSLA $359–$377 LOGGED (realized_vol ~2.5%; skew: FOMC decision day Wed Dec 9 + merger binary removed + NVDA 10-Q disclosures)
   - 30d formal stats (1 sample; TSLA 0% hit; insufficient calibration)
 
 ### ANT — Anthropic, PBC (frontier LLM lab, Claude)
@@ -268,7 +270,8 @@ These are historical anchors used by the Buying Window Tracker section.
 - **Day 10 close:** $111.78 CONFIRMED (December 2, 2026; +0.92%)
 - **Day 11 close:** $121.04 CONFIRMED (December 3, 2026; +8.28%; **NEW POST-IPO ATH CLOSING AND INTRADAY; range $115.50–$123.20; prior ATH $115.10 from Day 1/Day 8**)
 - **Day 12 close:** ~$126.00 CONFIRMED (December 4, 2026; +4.1%; resilient amid tech selloff; Nasdaq −2.37%; Russell US inclusion demand wave)
-- **Day 13 close:** UNCONFIRMED (December 7, 2026; yfinance blocked; no web search confirmation available)
+- **Day 13 close:** UNCONFIRMED (December 7, 2026; yfinance blocked; no web confirmation found)
+- **Day 14 close:** UNCONFIRMED (December 8, 2026; session ran during market hours)
 - **MSCI large-cap inclusion:** Executed November 30, 2026 close | **Russell US fast entry:** At close December 11, effective December 14, 2026 (**OFFICIALLY CONFIRMED** by FTSE Russell notice) | **Nasdaq-100 effective December 21, 2026 (CONFIRMED NEW — Nasdaq official press release Dec 3; via Fast Entry rules)** | **FTSE Global Equity Index Series:** Effective December 21, 2026
 - **~$30B+ passive index buying mapped:** Smartkarma analysis across MSCI/Russell/FTSE; **JPMorgan estimates ~$12.7B in Nasdaq-100 index buying required for Dec 21 addition**
 - **Options on Cboe:** Since approximately November 23-24, 2026
@@ -292,8 +295,8 @@ These are historical anchors used by the Buying Window Tracker section.
 - **IPO price:** $135 | **Day 1 close:** $161.11 | **ATH intraday:** $225.64 (Day 5, June 16) | **All-time closing low:** $107.01 (July 28)
 - **Dec 4 close:** ~$132.01 APPROXIMATELY CONFIRMED (financefeeds.com; −4.85% from $138.74 Dec 3; ~2.2% below $135 IPO price)
 - **Google $920M/month compute deal (Oct 2026 – Jun 2029; ~$30B total)** confirmed from IPO filing
-- **Tesla-SpaceX merger**: Committees active; **Tesla 8-K filed Dec 4 — vote results only, no merger update**; Denholm: "no guarantee"; CNBC: merger talks "aiming for Christmas"; Bloomberg "possibly December or 2027"; Dec 3 annual meeting no merger ballot; 20%+ premium sought; Deepwater: 90% odds H1 2027
-- **DEC 8 BLOCK EXPIRY CONFIRMED (REUTERS/HERALD CORP; TUESDAY DEC 8): FLOAT RISES TO 40% OF TOTAL; REMAINING 60% (INCLUDING MUSK STAKE) TRADABLE MID-2027**
+- **TESLA-SPACEX MERGER: TERMINATED DEC 7 (8-K)** — "unable to agree on valuation"; committees dissolved; merger binary removed
+- **DEC 8 BLOCK EXPIRY TODAY: 797.6M SHARES UNLOCK AFTER CLOSE; FLOAT RISES TO 40%; MUSK STAKE LOCKED UNTIL MID-2027; NO MERGER BUFFER**
 
 ### NVDA — NVIDIA Corporation (AI chips & data center GPUs)
 - **Classification:** Mature public
