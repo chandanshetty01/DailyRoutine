@@ -3,63 +3,63 @@
 The routine reads this on start and rewrites it before exit.
 
 ## Last run
-2026-12-13T01:02:00Z (two-hundred-and-seventeenth run — Sunday December 13, 2026; NON-TRADING DAY; last confirmed closes: CBRS $105.31 (Dec 11) · ANT $121.64 (Dec 11) · TSLA $344.85 (Dec 11) · SPCX $137.98 (Dec 9 confirmed) · Dec 13→14 predictions logged: CBRS $96–$115 / TSLA $336–$353)
+2026-12-14T01:02:00Z (two-hundred-and-eighteenth run — Monday December 14, 2026; TRADING DAY; ANT Russell 1000 effective at open; underwriter quiet period ends; reportedly +~11% (unconfirmed); ANT 303M unlock tomorrow Dec 15; EU FSD TCMV binary vote tomorrow Dec 15; Dec 14→15 predictions logged: CBRS $96–$115 / TSLA $336–$353)
 
 ## Tracked private companies
 | Company | Latest known IPO status | Source | Last checked |
 |---|---|---|---|
-| OpenAI | ~2027 target; confidential S-1 Jun 8; public S-1 not filed; ~$852B–$1.25T val; JPMorgan partnership (Nov 2026); CFO: "will go public in 2027"; Q4 annualized revenue ~$50B (~20% miss vs internal target, WSJ Dec 4); no update Dec 13 | _prior runs_ | 2026-12-04 |
-| Anthropic | **NOW PUBLIC — NASDAQ: ANT; DAY 148 (LAST TRADING DAY DEC 11); DEC 11 CLOSE $121.64 (+4.68%; RUSSELL 1000 INCLUSION ~$2.5B DEMAND) · DEC 15 UNLOCK 303M SHARES · NASDAQ-100 DEC 21 (CONFIRMED; ~$12.7B INDEX BUYING) · FTSE GLOBAL DEC 21; QUIET PERIOD ~DEC 23-24** | _prior runs_ | 2026-12-13 |
-| SpaceX | PUBLIC as of June 12, 2026. NASDAQ: SPCX. IPO price $135/share; Day 1 close $161.11; ATH intraday $225.64 (Day 5); all-time closing low $107.01 (July 28); **DEC 9 CLOSE CONFIRMED $137.98 (+2.11%; above prior carry ~$135); DEC 10–11 CLOSE UNCONFIRMED (CARRY ~$138); MERGER TERMINATED DEC 7 VIA 8-K; MUSK STAKE LOCKED UNTIL MID-2027; FLOAT NOW ~40% AFTER DEC 8 LOCKUP EXPIRY 797.6M SHARES** | _heygotrade.com (search-confirmed Dec 13)_ | 2026-12-13 |
-| Databricks | **~H2 2027 IPO** — $225B valuation round in talks (WSJ Nov 24, up 18% from $190B Aug 2026 round); ARR >$7B run-rate (+80% YoY); CEO: "2026 terrible year to go public"; no IPO date; no update Dec 13 | _prior runs_ | 2026-12-04 |
+| OpenAI | ~2027 target; confidential S-1 Jun 8; public S-1 not filed; ~$852B–$1.25T val; JPMorgan partnership (Nov 2026); CFO: "will go public in 2027"; Q4 annualized revenue ~$50B (~20% miss vs internal target, WSJ Dec 4); no update Dec 14 | _prior runs_ | 2026-12-04 |
+| Anthropic | **NOW PUBLIC — NASDAQ: ANT; DAY 18 DEC 14; RUSSELL 1000 EFFECTIVE DEC 14 OPEN; UNDERWRITER QUIET PERIOD ENDS DEC 14 (25 CAL DAYS); REPORTEDLY +~10.98% DEC 14 (UNCONFIRMED; WEBFETCH BLOCKED) · DEC 11 LAST CONFIRMED $121.64 (+4.68%; RUSSELL 1000 INCLUSION ~$2.5B DEMAND) · DEC 15 UNLOCK 303M SHARES (5-TRANCHE THRU FEB 2 2027) · NASDAQ-100 DEC 21 (CONFIRMED; ~$12.7B INDEX BUYING) · FTSE GLOBAL DEC 21; QUIET PERIOD ~DEC 23-24** | _search-confirmed Dec 14_ | 2026-12-14 |
+| SpaceX | PUBLIC as of June 12, 2026. NASDAQ: SPCX. IPO price $135/share; Day 1 close $161.11; ATH intraday $225.64 (Day 5); all-time closing low $107.01 (July 28); **DEC 9 CLOSE CONFIRMED $137.98 (+2.11%); DEC 10–14 CARRY ~$138 (UNCONFIRMED); MERGER TERMINATED DEC 7 VIA 8-K; MUSK STAKE LOCKED UNTIL MID-2027; FLOAT NOW ~40% AFTER DEC 8 LOCKUP EXPIRY 797.6M SHARES** | _prior runs_ | 2026-12-13 |
+| Databricks | **~H2 2027 IPO** — $165–175B valuation round in talks (up from $134B Dec 2025 Series L); ARR >$7B run-rate (+80% YoY); CEO: "2026 terrible year to go public"; no IPO date; no update Dec 14 | _TNW search-confirmed Dec 14_ | 2026-12-14 |
 | Mistral | **CONFIRMED CLOSED: €3B at $24B valuation (Sep 8, 2026)**; Samsung + PSG Equity + Scaleup Europe co-led; CEO: "wants IPO"; no timeline | _prior runs_ | 2026-10-30 |
-| Cerebras | PUBLIC as of May 14, 2026. NASDAQ: CBRS. IPO price $185/share; Day 1 close $311.07 (+68%); **DAY 148 (LAST TRADING DAY DEC 11); DEC 11 CLOSE $105.31 (+4.59% OFFICIAL; SETTLED AT 50× P/S FLOOR $105 CANACCORD CEILING); DEC 13→14 PREDICTION LOGGED: $96–$115** | _prior runs_ | 2026-12-13 |
+| Cerebras | PUBLIC as of May 14, 2026. NASDAQ: CBRS. IPO price $185/share; Day 1 close $311.07 (+68%); **DAY 149 DEC 14; DEC 11 CLOSE $105.31 (+4.59% OFFICIAL; DEC 14 UNCONFIRMED; DEC 14→15 PREDICTION LOGGED: $96–$115)** | _prior runs_ | 2026-12-14 |
 
 ## AI / quantum IPOs filed or upcoming
 | Company | Sector | Status | Expected Date | Ticker | Source |
 |---|---|---|---|---|---|
 | OpenAI | AI | ~2027; confidential S-1 Jun 8; JPMorgan partnership formed; CFO: "will go public in 2027"; Q4 annualized rev ~$50B (20% miss vs target) | ~2027 | TBD | _prior runs_ |
-| Anthropic | AI | **NOW PUBLIC (NASDAQ: ANT; DEBUTED THU NOV 19, 2026); DEC 11 CLOSE $121.64 (+4.68%; RUSSELL 1000 INCLUSION) · DEC 15 UNLOCK 303M SHARES · NASDAQ-100 DEC 21 (CONFIRMED) · FTSE DEC 21; QUIET PERIOD ~DEC 23-24** | DEBUTED 2026-11-19 | ANT (NASDAQ) | _prior runs_ |
-| **Nscale** | AI | S-1/A NOV 12, 2026; NYSE: NSCL; $44.6B Anthropic anchor; $103.4B TCV; **IPO CONFIRMED DELAYED TO 2027 (Bloomberg Dec 3); MARCH 2027 TARGET; INVESTOR BIDS $16–19B VS. $30B+ TARGET; SEEKING $3.5B PRE-IPO BRIDGE** | **2027 (Q1 target)** | NSCL (NYSE) | _prior runs_ |
+| Anthropic | AI | **NOW PUBLIC (NASDAQ: ANT; DEBUTED THU NOV 19, 2026); DAY 18 DEC 14; RUSSELL 1000 DEC 14; QUIET PERIOD DEC 14; DEC 15 UNLOCK 303M SHARES; NASDAQ-100 DEC 21 (CONFIRMED); FTSE DEC 21; QUIET PERIOD ~DEC 23-24** | DEBUTED 2026-11-19 | ANT (NASDAQ) | _prior runs_ |
+| **Nscale** | AI | S-1/A NOV 12, 2026; NYSE: NSCL; $44.6B Anthropic anchor; $103.4B TCV; **IPO CONFIRMED DELAYED TO 2027 (Bloomberg Dec 3); MARCH 2027 TARGET; INVESTOR BIDS $16–19B VS. $30B+ TARGET; SEEKING $3.5B PRE-IPO BRIDGE (NVIDIA + THIRD POINT)** | **2027 Q1 (March target)** | NSCL (NYSE) | _prior runs_ |
 | Syntiant | AI | S-1/A Aug 31; edge AI chips; SYTN; Intel/MS-backed; ~$300M est. deal size; no roadshow date | Q4 2026 target (no firm date; likely slipped to 2027) | SYTN | _prior runs_ |
 | Lambda | AI / Cloud | Pre-filing; GPU cloud; >$1.5B rev run-rate; MS/JPM/Citi hired; IPO as soon as 2027 | ~H2 2027 | TBD | _prior runs_ |
 | SoftBank Roze | AI / Robotics | Pre-filing; $100B val target; H2 2026 US IPO target (may slip 2027) | ~H2 2026–2027 | TBD | _prior runs_ |
-| Databricks | AI | ~H2 2027 IPO; $225B val round in talks (WSJ Nov 24, up from $190B Aug) | ~H2 2027 | TBD | _prior runs_ |
+| Databricks | AI | ~H2 2027 IPO; $165–175B val round in talks (up from $134B Dec 2025 Series L; prior carry was $225B — that figure unconfirmed; corrected to $165–175B per TNW Dec 2026) | ~H2 2027 | TBD | _TNW search-confirmed Dec 14_ |
 | Asia AI Group | AI | S-1 filed Jul 1, 2026; AI consulting; no pricing date | TBD | TBD | _prior runs_ |
-| SeeQC | Quantum | S-1 filed Jun 29; digital quantum chip infra; SEQC; $65M PIPE + Allegro merger; FY2025 rev $4.2M; no pricing date | TBD | SEQC | _prior runs_ |
-| DeepSeek | AI | Mainland China STAR Market IPO ~2027; NOT a US listing | ~2027 | TBD | _prior runs_ |
+| SeeQC | Quantum | S-1 filed Jun 29; digital quantum chip infra; SEQC; $65M PIPE + Allegro merger; FY2025 rev $4.2M; going-concern flag; no pricing date | TBD | SEQC | _prior runs_ |
+| DeepSeek | AI | Mainland China STAR Market IPO ~2027; Reuters: aims to file by Feb 6, 2027; debut ~mid-2027; NOT a US listing | ~2027 | TBD | _search-confirmed Dec 14_ |
 
 ## Recently completed AI / quantum IPOs (last 30 days)
 | Company | Ticker | IPO Date | IPO Price | Notes |
 |---|---|---|---|---|
-| Anthropic | NASDAQ: ANT | 2026-11-19 | $83/share | 980M Class A; $81.3B raise (record US IPO); Day 1 $97.17 (+17%); Day 148 last trading day Dec 11; **Dec 11 close $121.64 (confirmed +4.68%; Russell 1000 inclusion ~$2.5B demand; effective Dec 14 open)**; Dec 15 unlock 303M shares; Nasdaq-100 Dec 21 (CONFIRMED; ~$12.7B); FTSE Dec 21; quiet period ~Dec 23-24 |
-| SpaceX | NASDAQ: SPCX | 2026-06-12 | $135/share | Day 1 $161.11; ATH $225.64; ATL $107.01; Dec 9 close $137.98 confirmed (+2.11%; above prior carry ~$135; Dec 8 lockup expiry 797.6M shares; float now ~40%); Dec 10–11 unconfirmed (carry ~$138); Musk locked until mid-2027; Tesla merger terminated Dec 7 |
+| Anthropic | NASDAQ: ANT | 2026-11-19 | $83/share | 980M Class A; $81.3B IPO + $119.5B total incl. concurrent private placement; Day 1 $97.17 (+17%); Day 18 Dec 14 (Russell 1000 effective at open; quiet period ends; reportedly +~11% unconfirmed); Dec 11 close $121.64 (confirmed +4.68%); Dec 15 unlock 303M shares; Nasdaq-100 Dec 21 (CONFIRMED; ~$12.7B); FTSE Dec 21; quiet period ~Dec 23-24 |
+| SpaceX | NASDAQ: SPCX | 2026-06-12 | $135/share | Day 1 $161.11; ATH $225.64; ATL $107.01; Dec 9 close $137.98 confirmed (+2.11%); Dec 10-14 carry ~$138 (unconfirmed); Musk locked until mid-2027; Tesla merger terminated Dec 7; float ~40% after Dec 8 lockup expiry 797.6M shares |
 | Quantinuum | NASDAQ: QNT | 2026-06-04 | $60/share | Day 1 $60.38; ATH $86.79; Lockup expired Dec 1–2 (confirmed); post-lockup ~$32–35 (down ~44–45% from IPO); 52w range ~$27.11–$86.79; Q3 earnings Nov 5: rev $9.1M (+233% YoY); next earnings Feb 4, 2027 |
-| Cerebras Systems | NASDAQ: CBRS | 2026-05-14 | $185/share | Day 148 last trading day Dec 11; Dec 11 close $105.31 (confirmed +4.59%; official; settled at 50× P/S floor $105 Canaccord ceiling); Dec 13→14 prediction $96–$115 logged |
+| Cerebras Systems | NASDAQ: CBRS | 2026-05-14 | $185/share | Day 149 Dec 14; Dec 11 close $105.31 (confirmed +4.59%; settled at 50× P/S floor $105 Canaccord ceiling); Dec 14 close unconfirmed; Dec 14→15 prediction $96–$115 logged |
 
 _Prior completed (outside 30-day window): Iambic IAM Oct 15; Horizon Quantum HQ Mar 20 SPAC; Xanadu XNDU Mar 27 SPAC; Infleqtion INFQ Feb 17._
 
 ## 30-day rolling watch items
-1. **ANT INDEX CASCADE: DEC 15 UNLOCK 303M SHARES · NASDAQ-100 DEC 21 (CONFIRMED; ~$12.7B INDEX BUYING) · FTSE GLOBAL DEC 21 · QUIET PERIOD ~DEC 23-24; DEC 11 CLOSE $121.64 (RUSSELL 1000 INCLUSION CONFIRMED +4.68%)**: Russell demand wave (DEC 11 DELIVERED) → unlock supply event (Tue Dec 15) → Nasdaq-100+FTSE dual rebalancing (Mon Dec 21). Demand wave then supply event in rapid succession. CARRIED 2026-12-13.
-2. **CBRS DEC 11 OFFICIAL CLOSE CONFIRMED $105.31 (+4.59%); DEC 13→14 PREDICTION: $96–$115**: Institutional buying confirmed Dec 11 but could not sustain intraday gains (+10.4% peak → +4.59% official); stock settled exactly at Canaccord $105 ceiling (50× P/S floor). Watch for breakout (or rejection) above $105 ceiling on Monday Dec 14 with ANT Russell inclusion effective. CARRIED 2026-12-13.
-3. **TSLA EU FSD TCMV POSSIBLE VOTE TUE DEC 15 (BINARY; GERMANY CONFIRMED IN FAVOR; FRANCE REPORTEDLY SUPPORTING; FRANCE+GERMANY COMBINED ~62% EU POP < 65% THRESHOLD NEEDED; A "NO" WOULD REVOKE NATIONAL APPROVALS WITHIN 6 MONTHS; VOTE MAY BE POSTPONED AGAIN; ONE TRACKER FORECASTS Q2 2027 EU-WIDE FSD; 200D MA ~$387 OVERHEAD RESISTANCE AT −10.9%); DEC 11 CLOSE $344.85 (−0.87%)**: Updated Dec 13: Germany confirmed in favor (prior: "uncertain"); France reportedly supporting (per tesla-mag.com Transport Minister Tabarot); but combined ~62% EU pop still short of 65% qualified-majority threshold. Vote outcome remains highly uncertain. UPDATED 2026-12-13.
-4. **NVDA 10-Q FILED DEC 9 (WITHIN EXTENSION): MATERIAL WEAKNESSES IN FINANCIAL CONTROLS; PRIOR Q1/Q2 FY2026 SIGN-OFFS "SHOULD NO LONGER BE RELIED UPON"; NVDA CONFIRMS NO MISSTATEMENT OF PRIOR HISTORICAL FINANCIALS; CEO/CFO CONCLUDE DISCLOSURE CONTROLS INEFFECTIVE AS OF OCT 25; CITI CUTS PT $240→$190 (MAINTAINS BUY)**: 10-Q now filed; restatement risk partially resolved (no misstatement); governance uncertainty elevated pending board probe resolution; Taiwan export-control compliance review ongoing. CARRIED 2026-12-13.
-5. **FOMC CONFIRMED 25BP HIKE DEC 9 (12-0 VOTE; RANGE 4.00–4.25%; HAWKISH DOT PLOT: MEDIAN 2027 RATE ~4.6%): CPI NOV 2026 3.7% ANNUAL IN-LINE RELEASED DEC 10; MONTHLY −0.1%; CORE 2.9% YOY**: In-line CPI eases worst inflation fears after hawkish dot plot; validates Dec 9 rate decision. CARRIED 2026-12-13.
-6. **QNT QUANTINUUM LOCKUP EXPIRED DEC 1–2 (CONFIRMED); POST-LOCKUP PRICE ~$32–35 (DOWN ~44–45% FROM $60 IPO; 52W RANGE ~$27.11–$86.79); NEXT EARNINGS FEB 4, 2027**: Supply event live; next earnings Feb 4. CARRIED 2026-12-13.
-7. **NSCALE: IPO CONFIRMED DELAYED TO 2027 (BLOOMBERG DEC 3); MARCH 2027 TARGET; INVESTOR BIDS $16–19B VS. $30B+ TARGET; SEEKING $3.5B PRE-IPO BRIDGE; $1.69B NINE-MONTH LOSS**: Watch for new financing round announcement. CARRIED 2026-12-13.
-8. **FORECAST ACCURACY: DEC 13→14 LOGGED: CBRS $96–$115 / TSLA $336–$353 (SAME BASE PRICES AS DEC 12 LOG; NO NEW TRADING DATA SUNDAY). DEC 12→14 ALSO LOGGED (SUPERSEDED BY DEC 13 LOG). OVERALL (ALL-TIME): 55 EVALUATED; 60% HIT RATE; NO SYSTEMATIC BIASES. 30D WINDOW: NO EVALUATED PREDICTIONS (YFINANCE BLOCKED; DEC 8–12 ACTUALS PENDING)**: Dec 13 non-trading day; predictions carry forward with same ranges. UPDATED 2026-12-13.
-9. **DEC 15 HIGH-EVENT TUESDAY: TSLA EU FSD TCMV POSSIBLE VOTE (BINARY; MATH UNCERTAIN EVEN WITH GERMANY + FRANCE; VOTE MAY BE POSTPONED AGAIN) + ANT 303M SHARE UNLOCK (RAPID SUCCESSION AFTER RUSSELL DEC 14 EFFECTIVE)**: Both events land Tuesday Dec 15 — monitor setup volatility Mon Dec 14. CARRIED 2026-12-13.
-10. **DEEPSEEK: PREPARING MAINLAND CHINA (STAR MARKET) IPO ~2027 — NOT A US LISTING; NO S-1/F-1 FILED WITH SEC**: DeepSeek confirmed targeting domestic listing only; not in US pipeline. CARRIED 2026-12-13.
+1. **ANT INDEX CASCADE: DEC 14 RUSSELL 1000 EFFECTIVE (OPEN) + QUIET PERIOD ENDS (GOLDMAN/MORGAN STANLEY INITIATIONS) — REPORTEDLY +~10.98% DEC 14 (UNCONFIRMED) → DEC 15 UNLOCK 303M SHARES → DEC 21 NASDAQ-100+FTSE (~$12.7B) → DEC 23-24 QUIET PERIOD END**: Three overlapping catalysts in rapid succession — Dec 14 dual demand catalyst (index + analyst initiations), then Dec 15 supply event, then larger Dec 21 demand event. The 5-tranche unlock schedule runs through Feb 2, 2027; earnings-linked releases will be larger. UPDATED 2026-12-14.
+2. **CBRS DEC 11 CLOSE CONFIRMED $105.31 (+4.59%); DEC 14 CLOSE UNCONFIRMED; DEC 14→15 PREDICTION: $96–$115**: Stock settled at Canaccord $105 ceiling Dec 11; ANT sector flow on Dec 14 is the key input for whether CBRS breaks above $105 or rejects again. Watch Dec 14 close to evaluate $105 ceiling. UPDATED 2026-12-14.
+3. **TSLA EU FSD TCMV VOTE TUE DEC 15 (BINARY; GERMANY CONFIRMED IN FAVOR; FRANCE REPORTEDLY SUPPORTING; COMBINED ~62% EU POP < 65% THRESHOLD NEEDED; VOTE MAY BE POSTPONED AGAIN; "NO" WOULD REVOKE NATIONAL APPROVALS WITHIN 6 MONTHS; 200D MA ~$387 OVERHEAD RESISTANCE AT −10.9%); DEC 11 CLOSE $344.85**: Vote confirmed on Dec 15 TCMV agenda; threshold math uncertain even with both Germany and France in favor; Commission still wants technical changes; a postponement would be the third delay. CARRIED 2026-12-14.
+4. **NVDA 10-Q FILED DEC 9: MATERIAL WEAKNESSES; CEO/CFO: DISCLOSURE CONTROLS INEFFECTIVE AS OF OCT 25; CITI CUTS PT $240→$190 (MAINTAINS BUY); NO MISSTATEMENT CONFIRMED; TAIWAN EXPORT-CONTROL COMPLIANCE REVIEW ONGOING**: Governance uncertainty elevated; restatement risk partially resolved. No Dec 14 update. CARRIED 2026-12-14.
+5. **FOMC 25BP HIKE DEC 9 (12-0; RANGE 4.00–4.25%; HAWKISH DOT PLOT: MEDIAN 2027 ~4.6%); CPI NOV 2026 3.7% IN-LINE (DEC 10)**: In-line CPI eases worst inflation fears after hawkish dot plot. No Dec 14 update. CARRIED 2026-12-14.
+6. **QNT QUANTINUUM LOCKUP EXPIRED DEC 1–2 (CONFIRMED); POST-LOCKUP PRICE ~$32–35 (DOWN ~44–45% FROM $60 IPO; 52W RANGE ~$27.11–$86.79); NEXT EARNINGS FEB 4, 2027**: Supply event live; next earnings Feb 4. CARRIED 2026-12-14.
+7. **NSCALE: IPO CONFIRMED DELAYED TO 2027 Q1 (BLOOMBERG DEC 3); MARCH 2027 TARGET; INVESTOR BIDS $16–19B VS. $30B+ TARGET; $3.5B PRE-IPO BRIDGE (NVIDIA + THIRD POINT)**: Watch for new financing round announcement. CARRIED 2026-12-14.
+8. **FORECAST ACCURACY: DEC 14→15 LOGGED: CBRS $96–$115 / TSLA $336–$353. DEC 12→14 AND DEC 13→14 PREDICTIONS EVALUATE AT TODAY'S DEC 14 CLOSE (UNCONFIRMED VIA HELPER). OVERALL (ALL-TIME): 55 EVALUATED; 60% HIT RATE; NO SYSTEMATIC BIASES. 30D WINDOW: NO EVALUATED PREDICTIONS (YFINANCE BLOCKED; DEC 12–14 ACTUALS PENDING)**: Dec 14 is a live trading day; predictions evaluate today but actuals unavailable via yfinance (network-blocked). UPDATED 2026-12-14.
+9. **DEC 15 HIGH-EVENT TUESDAY: TSLA EU FSD TCMV POSSIBLE VOTE (BINARY; MATH UNCERTAIN EVEN WITH GERMANY + FRANCE; ~62% EU POP < 65% THRESHOLD) + ANT 303M SHARE UNLOCK (RAPID SUCCESSION AFTER RUSSELL DEC 14 + ANALYST INITIATIONS DEC 14)**: Triple-cascade landing: index demand wave (Dec 14) → analyst initiation ratings (Dec 14) → supply event (Dec 15) → Dec 15 FSD vote binary outcome (TSLA). CARRIED 2026-12-14.
+10. **DEEPSEEK: PREPARING MAINLAND CHINA (STAR MARKET) IPO ~2027 — REUTERS: AIMS TO FILE BY FEB 6, 2027; DEBUT ~MID-2027; NOT A US LISTING**: Reuters adds filing timeline detail. UPDATED 2026-12-14.
 
 ## Notes for next run
-- **NEXT TRADING SESSION: MONDAY DEC 14 (DAY 149 CBRS; DAY 149 ANT; ANT RUSSELL 1000 EFFECTIVE AT DEC 14 OPEN)**
-- **LAST CONFIRMED CLOSES**: CBRS $105.31 (Dec 11, official) · TSLA $344.85 (Dec 11, confirmed) · ANT $121.64 (Dec 11, confirmed) · SPCX $137.98 (Dec 9, confirmed) · NVDA ~$132.82 (Dec 9; Dec 10-11 unconfirmed)
-- **SPCX DEC 9 CLOSE CONFIRMED $137.98** (+2.11% from ~$135.13 Dec 8 est.); prior carry ~$135 updated to $137.98; Dec 10-11 carry now ~$138
-- **KEY EVENTS MON DEC 14**: ANT Russell 1000 effective at open (Day 149); CBRS breaks above/below $105 Canaccord ceiling with index sector flow; Dec 12→14 AND Dec 13→14 predictions evaluate at close (CBRS $96–$115 / TSLA $336–$353)
-- **KEY EVENTS TUE DEC 15**: TSLA EU FSD TCMV possible vote (BINARY; Germany confirmed in favor; France reportedly supporting; but France+Germany ~62% EU pop < 65% threshold; vote may be postponed again; a "no" would revoke existing national approvals within 6 months); ANT 303M share unlock (monitor supply vs index demand after Russell demand Dec 11 + Dec 14)
+- **NEXT TRADING SESSION: TUESDAY DEC 15 (DAY 150 CBRS; DAY 19 ANT; ANT 303M UNLOCK 6AM ET; TSLA EU FSD TCMV BINARY VOTE)**
+- **LAST CONFIRMED CLOSES**: CBRS $105.31 (Dec 11, official) · TSLA $344.85 (Dec 11, confirmed) · ANT $121.64 (Dec 11, confirmed) · SPCX $137.98 (Dec 9, confirmed) · NVDA ~$132.82 (Dec 9; Dec 10-14 unconfirmed)
+- **DEC 14 CLOSES UNCONFIRMED**: yfinance network-blocked; ANT reportedly +~10.98% (Blockonomi headline; unconfirmed; could not WebFetch); CBRS and TSLA Dec 14 closes not found via WebSearch
+- **KEY EVENTS TUE DEC 15**: ANT 303M share unlock (6am ET; 174M Class A + 129M Class N); TSLA EU FSD TCMV possible vote (binary — Germany + France ~62% EU pop, short of 65% threshold; vote may be postponed again; "no" = revoke national approvals within 6 months); Dec 14→15 predictions evaluate at close (CBRS $96–$115 / TSLA $336–$353)
 - **KEY EVENTS MON DEC 21**: ANT Nasdaq-100 + FTSE Global Large Cap inclusion (~$12.7B index demand)
-- **DEC 23-24**: ANT quiet period ends; analyst initiations expected (Canaccord $135 Buy; Oppenheimer $150; Melius $155; Needham $150; New Street $105 — 9+ total)
-- **TSLA EU FSD UPDATE**: Germany confirmed in favor (corrected from "uncertain"); France reportedly supporting (per tesla-mag.com; sources conflict — earlier source said "France opposes it"); but France+Germany combined ~62% EU pop still short of 65% qualified-majority threshold; Commission still wants further technical changes; Q2 2027 EU-wide FSD forecast from one tracker
+- **DEC 23-24**: ANT quiet period ends; analyst initiations expected (Canaccord $135 Buy; Oppenheimer $150; Melius $155; Needham $150; New Street $105; Wedbush $120; 9+ total — Dec 14 underwriter initiations now live)
+- **TSLA EU FSD UPDATE**: Germany confirmed in favor; France reportedly supporting; but France + Germany combined ~62% EU pop still short of 65% qualified-majority threshold; Commission still wants further technical changes; Q2 2027 EU-wide FSD forecast from one tracker; vote may be postponed again (third delay)
+- **ANT UNLOCK SCHEDULE (5 TRANCHES THRU FEB 2, 2027)**: Dec 15 (303M Class A+N) → Jan 5 (~303M) → Jan 19 (~353M) → Feb 2 (~353M earnings-linked); actual selling may be well below maximum
 
 ## Buying Window Tracker — anchor data (do not modify lightly)
 
@@ -218,6 +218,7 @@ These are historical anchors used by the Buying Window Tracker section.
 - **Day 146 close:** $106.02 CONFIRMED CORRECTED (December 9, 2026; +10.2% from $96.19; Canaccord Hold/$105 initiation; MU earnings lift)
 - **Day 147 close:** $100.69 REVISED (December 10, 2026)
 - **Day 148 close:** $105.31 CONFIRMED (December 11, 2026; +4.59% from $100.69; institutional buying; settled at 50× P/S floor $105 Canaccord ceiling)
+- **Day 149 close:** UNCONFIRMED (December 14, 2026; trading day; ANT Russell 1000 effective + analyst initiations — positive sector flow; Dec 14 close unavailable via yfinance)
 - **52w low (closing):** $81.71 CONFIRMED (November 5, 2026 — ALL-TIME CLOSING LOW); **all-time intraday low: $77.84 (November 5, 2026)**; ATH intraday: $386.34 (Day 1)
 - **Shares offered:** 30M Class A
 - **IPO gross proceeds:** $5.55B
@@ -233,33 +234,36 @@ These are historical anchors used by the Buying Window Tracker section.
 - **Trailing P/S est. at $105.31:** ~50.2× | **50× floor: ~$105 (CBRS at floor Dec 11)** | **Fwd P/S est.:** ~26.9×
 - **Reference price zones (trailing P/S):** 50× → ~$105 · 70× → ~$147 · 100× → ~$209 · 150× → ~$314 · 200× → ~$418
 - **Historical analogs:** ARM (−17% by wk 4), KVYO (−22% by mo 1), RDDT (−24% by wk 3), CRWV (−12% by wk 1)
-- **Forecast accuracy (last updated Dec 13):**
+- **Forecast accuracy (last updated Dec 14):**
   - Dec 10 → Dec 11: CBRS $95–$113 LOGGED → actual $105.31 ✓ HIT (~57% into band; informal)
   - Dec 10 → Dec 11: TSLA $340–$358 LOGGED → actual $344.85 ✓ HIT (~27% into band; informal)
-  - Dec 12 → Dec 14: CBRS $96–$115 LOGGED (realized_vol ~9%; $105.31 confirmed base; ANT Russell Dec 14 open skew)
-  - Dec 12 → Dec 14: TSLA $336–$353 LOGGED (realized_vol ~2.5%; $344.85 confirmed base; EU FSD Dec 15 binary catalyst)
-  - Dec 13 → Dec 14: CBRS $96–$115 LOGGED (same range; no new trading data Sunday)
-  - Dec 13 → Dec 14: TSLA $336–$353 LOGGED (same range; no new trading data Sunday)
+  - Dec 12 → Dec 14: CBRS $96–$115 LOGGED (realized_vol ~9%; $105.31 confirmed base; ANT Russell Dec 14 open skew) — PENDING ACTUALS
+  - Dec 12 → Dec 14: TSLA $336–$353 LOGGED (realized_vol ~2.5%; $344.85 confirmed base; EU FSD Dec 15 binary catalyst) — PENDING ACTUALS
+  - Dec 13 → Dec 14: CBRS $96–$115 LOGGED (same range; no new trading data Sunday) — PENDING ACTUALS
+  - Dec 13 → Dec 14: TSLA $336–$353 LOGGED (same range; no new trading data Sunday) — PENDING ACTUALS
+  - **Dec 14 → Dec 15: CBRS $96–$115 LOGGED (realized_vol ~9%; base last confirmed $105.31 Dec 11; ANT 303M unlock + analyst initiations skew)**
+  - **Dec 14 → Dec 15: TSLA $336–$353 LOGGED (realized_vol ~2.5%; base last confirmed $344.85 Dec 11; EU FSD TCMV binary vote Dec 15 — expands practical range significantly)**
   - 30d formal stats: 55 total evaluated; 60% hit rate; no systematic biases detected; 30d window empty (yfinance blocked)
 
 ### TSLA — Tesla, Inc.
 - **Classification:** Mature public (NASDAQ since 2010-06-29). Use 52w low/high/200d MA.
 - **52-week range:** ~$297.38 (52w closing low; intraday $297.82 July 30) – $498.83 (52w high; Dec 22, 2025)
 - **200d MA:** ~$387
-- **Dec 10 close:** $347.87 CONFIRMED (−0.33%)
 - **Dec 11 close:** $344.85 CONFIRMED (−0.87% from $347.87; down ~16% for the week ended Dec 11; continued post-merger slide + EU FSD delay)
+- **Dec 14 close:** UNCONFIRMED (trading day; carry $344.85; pre-positioning day ahead of EU FSD binary vote Dec 15)
 - **Q3 2026 EARNINGS (AMC OCT 21):** Non-GAAP EPS $0.48 (beat $0.45); revenue $28.05B; FSD subs 1.74M (+67% YoY); FCF $1.53B
 - **TESLA-SPACEX MERGER: TERMINATED DEC 7 (8-K)** — "unable to agree on the terms, including valuation"; both special committees dissolved; Tesla now pure-play EV+FSD
 - **FSD V15:** Launched for early access owners November 22-23, 2026
-- **EU FSD TCMV POSSIBLE VOTE: TUE DECEMBER 15** — Germany confirmed in favor (UPDATED Dec 13); France Transport Minister reportedly also supporting per tesla-mag.com (Dec 13); BUT France + Germany combined ~62% EU pop, short of 65% qualified-majority threshold needed; needs 15 of 27 member states + 65% EU population; Commission still wants further technical changes; a "no" would revoke existing national approvals within 6 months; one tracker forecasts Q2 2027 EU-wide FSD
+- **EU FSD TCMV POSSIBLE VOTE: TUE DECEMBER 15** — Germany confirmed in favor; France reportedly supporting per tesla-mag.com; BUT France + Germany combined ~62% EU pop, short of 65% qualified-majority threshold needed; needs 15 of 27 member states + 65% EU population; Commission still wants further technical changes; a "no" would revoke existing national approvals within 6 months; one tracker forecasts Q2 2027 EU-wide FSD; this would be the third delay if postponed
 - **Trailing P/E at $344.85 (Dec 11):** ~316.4× (est. FY2025 EPS ~$1.09) | **Forward P/E:** ~186.4× (~$1.85 FY2026 consensus) | **200d MA ~$387; TSLA now −10.9% below 200d MA**
-- **Forecast accuracy (last updated Dec 13):**
-  - Dec 12 → Dec 14: TSLA $336–$353 LOGGED
-  - Dec 13 → Dec 14: TSLA $336–$353 LOGGED (same; no new trading data Sunday)
+- **Forecast accuracy (last updated Dec 14):**
+  - Dec 12 → Dec 14: TSLA $336–$353 LOGGED — PENDING ACTUALS
+  - Dec 13 → Dec 14: TSLA $336–$353 LOGGED — PENDING ACTUALS
+  - **Dec 14 → Dec 15: TSLA $336–$353 LOGGED (EU FSD binary vote Dec 15 — expands practical range significantly)**
   - 30d formal stats: empty (yfinance blocked)
 
 ### ANT — Anthropic, PBC (frontier LLM lab, Claude)
-- **Classification:** New IPO (Day 1 = November 19, 2026)
+- **Classification:** New IPO (Day 1 = November 19, 2026); Day 18 as of December 14
 - **IPO price:** $83/share | **Day 1 close:** $97.17 (+17%) | **Day 1 intraday high:** $115.10
 - **Day 7 close:** $91.88 CONFIRMED (Nov 27)
 - **Day 8 close:** $106.45 CONFIRMED (Nov 30 — MSCI large-cap inclusion + post-quantum encryption finding)
@@ -269,13 +273,15 @@ These are historical anchors used by the Buying Window Tracker section.
 - **Day 14 close:** ~$111.60 EST. (December 8, 2026; −3.5% on 5-state delay letter)
 - **Day 15 close:** $118.47 CONFIRMED (December 9, 2026; +~6.2%; Dario Amodei AI safety bill support)
 - **Day 16 close:** $116.10 CONFIRMED (December 10, 2026; −2.0%; pre-Russell inclusion day)
-- **Day 17 close (Day 148):** $121.64 CONFIRMED (December 11, 2026; +4.68%; Russell 1000 inclusion ~$2.5B estimated buying; effective Dec 14 open)
-- **Index cascade:** Russell US Dec 11 close (DELIVERED; +4.68%) → Dec 15 unlock 303M shares → Nasdaq-100 Dec 21 (confirmed; ~$12.7B) → FTSE Dec 21 → quiet period ~Dec 23-24
-- **5-STATE DELAY REQUEST (DEC 7-8):** MA/NM/MD/IL/WA + NYC comptroller urged delay; DID NOT SUCCEED; inclusion proceeded
+- **Day 17 close:** $121.64 CONFIRMED (December 11, 2026; +4.68%; Russell 1000 inclusion ~$2.5B estimated buying; effective Dec 14 open)
+- **Day 18 close:** UNCONFIRMED (December 14, 2026; Russell 1000 effective at open; underwriter quiet period ends; reportedly +~10.98% per Blockonomi headline — could not verify; est. ~$134–$135 if accurate)
+- **Index cascade:** Russell US Dec 11 close (DELIVERED; +4.68%) → Dec 14 open (Russell 1000 effective; quiet period end; reportedly +~11%) → Dec 15 unlock 303M shares → Nasdaq-100 Dec 21 (confirmed; ~$12.7B) → FTSE Dec 21 → quiet period ~Dec 23-24
+- **Underwriter quiet period:** 25 calendar days from Nov 19 IPO = December 14. Goldman Sachs, Morgan Stanley et al. expected to initiate coverage today.
+- **5-tranche unlock schedule:** Dec 15 (174M Class A + 129M Class N = 303M) → Jan 5 (~303M) → Jan 19 (~353M) → Feb 2 (~353M earnings-linked); actual selling may be well below maximum
 - **Options on Cboe:** Since approximately Nov 23-24, 2026
-- **Analysts:** Canaccord $135 Buy; Oppenheimer $150 Outperform; Melius $155 Buy; Needham $150 Buy; New Street $105; Citizens $125; Wolfe $135; Seaport Neutral; 9+ total
-- **Dec 15 unlock:** 303M shares (ceoeconomy; unverified against EDGAR 424B4)
-- **Analyst quiet period:** ~Day 25 trading = ~Wednesday-Thursday December 23-24, 2026
+- **Analysts (pre-quiet-period-end):** Canaccord $135 Buy; Oppenheimer $150 Outperform; Melius $155 Buy; Needham $150 Buy; New Street $105; Citizens $125; Wolfe $135; Seaport Neutral; Wedbush $120; 9+ total
+- **Dec 15 unlock:** 303M shares (174M Class A + 129M Class N)
+- **Analyst quiet period:** 25 calendar days from Nov 19 IPO = December 14 — ENDS TODAY
 
 ### QNT — Quantinuum (trapped-ion quantum hardware + software)
 - **Classification:** New IPO (Day 1 = June 4, 2026)
@@ -288,10 +294,8 @@ These are historical anchors used by the Buying Window Tracker section.
 ### SPCX — SpaceX (launch + Starlink + xAI/Grok + Cursor coding AI)
 - **Classification:** New IPO (Day 1 = June 12, 2026)
 - **IPO price:** $135 | **Day 1 close:** $161.11 | **ATH intraday:** $225.64 (Day 5, June 16) | **All-time closing low:** $107.01 (July 28)
-- **Dec 7 close:** ~$128.20 EST.
-- **Dec 8 close:** ~$135.13 EST. (block expiry 797.6M shares; float now ~40%)
 - **Dec 9 close:** $137.98 CONFIRMED (search-confirmed Dec 13; +2.11% from ~$135.13)
-- **Dec 10–11 close:** UNCONFIRMED (carry ~$138 EST.)
+- **Dec 10–14 close:** UNCONFIRMED (carry ~$138 EST.)
 - **TESLA-SPACEX MERGER: TERMINATED DEC 7 (8-K)** — "unable to agree on valuation"; committees dissolved; merger binary removed
 - **Musk stake locked until mid-2027**
 
@@ -299,9 +303,9 @@ These are historical anchors used by the Buying Window Tracker section.
 - **Classification:** Mature public
 - **Jensen Huang REINSTATED as CEO effective November 23, 2026** (unanimous board vote)
 - **Dec 9 close:** $132.82 CONFIRMED (+2.28%; MU Micron earnings beat lifted chip sector)
-- **Dec 10–11 close:** UNCONFIRMED (carry $132.82)
-- **10-Q: FILED DEC 9 (WITHIN 5-DAY EXTENSION); MATERIAL WEAKNESSES DISCLOSED; PRIOR Q1/Q2 FY2026 QUARTERLY SIGN-OFFS "SHOULD NO LONGER BE RELIED UPON"; CEO/CFO CONCLUDE DISCLOSURE CONTROLS INEFFECTIVE AS OF OCT 25; NVDA CONFIRMS NO MISSTATEMENT OF PRIOR HISTORICAL FINANCIALS; CITI CUTS PT $240→$190 (MAINTAINS BUY)**: 10-Q filed; restatement risk partially resolved
+- **Dec 10–14 close:** UNCONFIRMED (carry $132.82)
+- **10-Q: FILED DEC 9 (WITHIN 5-DAY EXTENSION); MATERIAL WEAKNESSES DISCLOSED; CEO/CFO: DISCLOSURE CONTROLS INEFFECTIVE AS OF OCT 25; NVDA CONFIRMS NO MISSTATEMENT OF PRIOR HISTORICAL FINANCIALS; CITI CUTS PT $240→$190 (MAINTAINS BUY)**: 10-Q filed; restatement risk partially resolved
 - **DOJ AG BLANCHE DEC 6**: "Absolutely no evidence" of crimes by Nvidia or Huang; but Megaspeed + export-control probes "still going strong"
 - **S&P GLOBAL CREDIT WATCH (DEC 7)**: Potential downgrade; governance + probe scope
-- **TAIWAN EXPORT-CONTROL COMPLIANCE REVIEW ONGOING**: Material in 10-Q; potential fines/penalties described as "reasonably possible and potentially material"; loss range not yet estimable
+- **TAIWAN EXPORT-CONTROL COMPLIANCE REVIEW ONGOING**: Material in 10-Q; potential fines/penalties described as "reasonably possible and potentially material"
 - **Q3 FY2027 EARNINGS (AMC NOV 17):** Revenue $115.84B (+103% YoY; beat); Q4 guidance $130B ±3%; $150B buyback
