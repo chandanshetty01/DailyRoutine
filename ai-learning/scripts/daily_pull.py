@@ -1,22 +1,21 @@
 #!/usr/bin/env python3
 """
-ai-learning daily pull — fetch tracked accounts' X timelines (twitterapi.io) and
+ai-learning daily pull — fetch tracked accounts' X timelines and
 blog feeds, and merge them into durable per-account stores the cloud weekly
 routine summarizes.
 
 History: originally Nitter RSS (free), which died for good on 2026-08-21. X
-itself returns 402 to unauthenticated fetches. Since 2026-09-23 X posts come
-from twitterapi.io (pay-per-use, ~$1/mo at this volume); first-party blog feeds
-supplement five accounts.
+itself returns 402 to unauthenticated fetches. First-party blog feeds supplement five accounts.
 
-API key: env TWITTERAPI_KEY, else ~/.config/ai-learning/twitterapi.key. The key
+Set BLIPBIRD_API_KEY for paid X timeline reads. Unset it to select the legacy
+TWITTERAPI_KEY or ~/.config/ai-learning/twitterapi.key (retired endpoint). The key
 is a secret and must NEVER be committed — this repo backs a public site.
 
 Stores: ai-learning/raw/<handle>.jsonl (one JSON object per line, newest first,
 deduped by tweet id / blog URL). ai-learning/raw/_meta.json holds per-account
 pull info.
 """
-import json, re, sys, os, time, urllib.request, urllib.parse
+import json, re, sys, os, time, urllib.error, urllib.request, urllib.parse
 from email.utils import parsedate_to_datetime
 from xml.etree import ElementTree as ET
 from datetime import datetime, timezone, timedelta
@@ -65,6 +64,13 @@ MANIFEST_DIRS = ["ipo-watch/log", "ipo-watch/monthly", "ai-learning/log"]
 MANIFEST = os.path.join(REPO_ROOT, "docs", "manifest.json")
 
 
+def x_source():
+    key = os.environ.get("BLIPBIRD_API_KEY", "").strip()
+    if key:
+        return "blipbird", key
+    return "twitterapi.io", api_key()
+
+
 def api_key():
     k = os.environ.get("TWITTERAPI_KEY", "").strip()
     if not k and os.path.exists(KEY_FILE):
@@ -96,31 +102,39 @@ def _tweet_row(t, handle):
     }
 
 
-def fetch_x(handle, known_ids, key):
+def fetch_x(handle, known_ids, key, provider="twitterapi.io"):
     """Page through the user's recent tweets until we reach already-stored ids
     or BACKFILL_DAYS. Returns {id: row}."""
+    url = ("https://api.blipbird.com/twitter/user/last_tweets"
+           if provider == "blipbird" else TWITTERAPI_URL)
     out, cursor = {}, ""
+    seen_cursors = set()
     cutoff = datetime.now(timezone.utc) - timedelta(days=BACKFILL_DAYS)
     for _ in range(MAX_PAGES):
         q = {"userName": handle}
         if cursor:
             q["cursor"] = cursor
         req = urllib.request.Request(
-            f"{TWITTERAPI_URL}?{urllib.parse.urlencode(q)}",
-            headers={"X-API-Key": key, "User-Agent": UA},
+            f"{url}?{urllib.parse.urlencode(q)}",
+            headers={"User-Agent": UA},
         )
+        req.add_unredirected_header("X-API-Key", key)
         # twitterapi.io latency varies wildly (10-50s observed): long timeout + 1 retry.
         for attempt in (1, 2):
             try:
                 with urllib.request.urlopen(req, timeout=90) as r:
                     data = json.load(r)
                 break
+            except urllib.error.HTTPError as exc:
+                if exc.code in (401, 403, 410) or attempt == 2:
+                    raise
+                time.sleep(5)
             except Exception:
                 if attempt == 2:
                     raise
                 time.sleep(5)
         if data.get("status") != "success":
-            raise RuntimeError(f"twitterapi: {data.get('msg') or data}")
+            raise RuntimeError(f"{provider}: timeline request failed")
         tweets = (data.get("data") or {}).get("tweets") or data.get("tweets") or []
         reached_known = reached_cutoff = False
         for t in tweets:
@@ -134,6 +148,9 @@ def fetch_x(handle, known_ids, key):
         cursor = data.get("next_cursor") or ""
         if reached_known or reached_cutoff or not data.get("has_next_page") or not cursor:
             break
+        if cursor in seen_cursors:
+            raise RuntimeError(f"{provider}: repeated timeline cursor")
+        seen_cursors.add(cursor)
     return out
 
 
@@ -208,20 +225,20 @@ def load_store(path):
     return store
 
 
-def pull_account(handle, key):
+def pull_account(handle, key, provider="twitterapi.io"):
     store_path = os.path.join(RAW_DIR, f"{handle}.jsonl")
     store = load_store(store_path)
     fresh, sources, errors = {}, [], []
 
-    # X timeline via twitterapi.io
+    # X timeline
     if key:
         try:
-            fresh.update(fetch_x(handle, set(store), key))
-            sources.append("twitterapi.io")
+            fresh.update(fetch_x(handle, set(store), key, provider))
+            sources.append(provider)
         except Exception as e:
             errors.append(f"x: {e}")
     else:
-        errors.append("x: no TWITTERAPI_KEY / key file")
+        errors.append("x: no BLIPBIRD_API_KEY or legacy X key")
 
     # First-party blog feed (primary live source for handles that have one)
     if handle in BLOG_FEEDS:
@@ -276,14 +293,14 @@ def main():
         build_manifest()
         return
     os.makedirs(RAW_DIR, exist_ok=True)
-    key = api_key()
+    provider, key = x_source()
     meta = {"last_pull_utc": datetime.now(timezone.utc).isoformat(), "accounts": {}}
     failures = 0
     for i, handle in enumerate(ACCOUNTS):
         if i:
             time.sleep(FETCH_DELAY_S)
         try:
-            info = pull_account(handle, key)
+            info = pull_account(handle, key, provider)
             meta["accounts"][handle] = info
             print(f"OK  {handle}: total={info['total_posts']} (+{info['new_this_pull']} new)")
         except Exception as e:
