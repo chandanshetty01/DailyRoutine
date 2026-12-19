@@ -3,7 +3,7 @@
 The routine reads this on start and rewrites it before exit.
 
 ## Last run
-2026-12-18T01:07:00Z (222nd run — Friday Dec 18 UTC; US session Dec 17 closes UNCONFIRMED: yfinance/EDGAR/Yahoo blocked by network policy; Dec 17 market recap snippet unverified: S&P −1.16%, Nasdaq −1.81%; Dec 17→18 predictions CBRS $116–$139 / TSLA $354–$373 carried, not re-logged)
+2026-12-19T01:07:00Z (223rd run — Saturday Dec 19 UTC; markets closed; Dec 17–18 closes for CBRS/TSLA/ANT/NVDA still UNCONFIRMED: yfinance/EDGAR blocked, web search returned nothing after Dec 16; no new predictions logged)
 
 ## Tracked private companies
 | Company | Latest known IPO status | Source | Last checked |
@@ -52,6 +52,7 @@ _Prior completed (outside 30-day window): Iambic IAM Oct 15; Horizon Quantum HQ 
 10. **DEEPSEEK: PREPARING MAINLAND CHINA (STAR MARKET) IPO ~2027 — REUTERS: AIMS TO FILE BY FEB 6, 2027; DEBUT ~MID-2027; NOT A US LISTING**: Reuters adds filing timeline detail. CARRIED 2026-12-17.
 
 ## Notes for next run
+- **RUN 2026-12-19 (SAT)**: no new data; backfill Dec 17/18 closes if reachable; Dec 16→17 and Dec 17→18 predictions unevaluated. Next session Mon Dec 21: ANT Nasdaq-100/FTSE inclusion effective (funds bought at Dec 18 close).
 - **RUN 2026-12-18 LIMITS**: market data helper, EDGAR and Yahoo blocked; Dec 17 closes for CBRS/TSLA/ANT/NVDA unconfirmed — backfill on next run if reachable. Dec 16→17 and Dec 17→18 predictions still unevaluated. Next session Fri Dec 18 triple witching; Mon Dec 21 ANT Nasdaq-100.
 - **NEXT TRADING SESSION: FRIDAY DEC 18 — TRIPLE WITCHING (QUARTERLY OPTIONS + FUTURES EXPIRY) + LAST SESSION BEFORE DEC 21 NASDAQ-100 RECONSTITUTION (ANT IN; CRWV+OTHERS OUT). ELEVATED VOLUME/VOLATILITY EXPECTED. INDEX FUNDS ADJUST AT DEC 18 CLOSE.**
 - **LAST CONFIRMED CLOSES (DEC 16, 2026)**: CBRS ~$127.61 (confirmed MarketBeat/Google Finance; +17.1%) · TSLA ~$363.56 (confirmed Schwab/HeyGoTrade; −0.72%) · ANT ~$131.40 (confirmed Investing.com/Google Finance; +1.69%; ATH intraday $134.57) · NVDA ~$123.28 (confirmed StockAnalysis/Yahoo Finance; +3.41%) · SPCX ~$139 (est, unconfirmed Dec 11–17 carry)
