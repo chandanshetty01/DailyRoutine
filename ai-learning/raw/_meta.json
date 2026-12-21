@@ -1,68 +1,62 @@
 {
-  "last_pull_utc": "2026-11-26T00:00:06.876450+00:00",
+  "last_pull_utc": "2026-12-21T00:02:03.846790+00:00",
   "accounts": {
     "bcherny": {
-      "source": "twitterapi.io",
-      "errors": null,
-      "total_posts": 146,
-      "new_this_pull": 0,
-      "newest_date": "2026-11-24T18:14:56+00:00"
+      "error": "x: HTTP Error 410: Gone"
     },
     "_catwu": {
-      "source": "twitterapi.io",
-      "errors": null,
-      "total_posts": 38,
-      "new_this_pull": 0,
-      "newest_date": "2026-11-05T00:25:34+00:00"
+      "error": "x: HTTP Error 410: Gone"
     },
     "alexalbert__": {
-      "source": "twitterapi.io",
-      "errors": null,
-      "total_posts": 44,
-      "new_this_pull": 0,
-      "newest_date": "2026-11-12T20:54:59+00:00"
+      "error": "x: HTTP Error 410: Gone"
     },
     "simonw": {
-      "source": "twitterapi.io, https://simonwillison.net/atom/everything/",
-      "errors": null,
-      "total_posts": 343,
-      "new_this_pull": 3,
-      "newest_date": "2026-11-25T23:26:32+00:00"
+      "source": "https://simonwillison.net/atom/everything/",
+      "errors": [
+        "x: HTTP Error 410: Gone"
+      ],
+      "total_posts": 372,
+      "new_this_pull": 29,
+      "newest_date": "2026-12-20T22:50:17+00:00"
     },
     "karpathy": {
-      "source": "twitterapi.io, https://karpathy.bearblog.dev/feed/",
-      "errors": null,
+      "source": "https://karpathy.bearblog.dev/feed/",
+      "errors": [
+        "x: HTTP Error 410: Gone"
+      ],
       "total_posts": 38,
       "new_this_pull": 0,
       "newest_date": "2026-11-07T17:07:31+00:00"
     },
     "emollick": {
-      "source": "twitterapi.io, https://www.oneusefulthing.org/feed",
-      "errors": null,
-      "total_posts": 538,
+      "source": "https://www.oneusefulthing.org/feed",
+      "errors": [
+        "x: HTTP Error 410: Gone"
+      ],
+      "total_posts": 539,
       "new_this_pull": 1,
-      "newest_date": "2026-11-25T15:59:49+00:00"
+      "newest_date": "2026-11-30T22:03:20+00:00"
     },
     "swyx": {
-      "source": "twitterapi.io, https://www.latent.space/feed",
-      "errors": null,
-      "total_posts": 677,
-      "new_this_pull": 12,
-      "newest_date": "2026-11-25T22:28:01+00:00"
+      "source": "https://www.latent.space/feed",
+      "errors": [
+        "x: HTTP Error 410: Gone"
+      ],
+      "total_posts": 697,
+      "new_this_pull": 20,
+      "newest_date": "2026-12-19T06:17:33+00:00"
     },
     "rasbt": {
-      "source": "twitterapi.io, https://magazine.sebastianraschka.com/feed",
-      "errors": null,
-      "total_posts": 106,
+      "source": "https://magazine.sebastianraschka.com/feed",
+      "errors": [
+        "x: HTTP Error 410: Gone"
+      ],
+      "total_posts": 108,
       "new_this_pull": 2,
-      "newest_date": "2026-11-25T14:06:00+00:00"
+      "newest_date": "2026-12-19T12:51:30+00:00"
     },
     "levelsio": {
-      "source": "twitterapi.io",
-      "errors": null,
-      "total_posts": 836,
-      "new_this_pull": 11,
-      "newest_date": "2026-11-25T19:26:53+00:00"
+      "error": "x: HTTP Error 410: Gone"
     }
   }
 }
