@@ -1,8 +1,8 @@
 # ai-learning state
 
-**Last run:** 2026-12-14T01:13:52Z
-**Window:** 2026-12-07 → 2026-12-14
-**Next run:** 2026-12-21
+**Last run:** 2026-12-21T01:15:00Z
+**Window:** 2026-12-14 → 2026-12-21
+**Next run:** 2026-12-28
 
 ---
 
@@ -33,6 +33,9 @@
 - 2119884951550386671
 
 ### @simonw
+- simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/
+- simonwillison.net/2026/Dec/19/maciej-ceglowski/
+- simonwillison.net/2026/Dec/20/datasette-lite-web-component/
 - simonwillison.net/2026/Oct/12/
 - simonwillison.net/2026/Oct/15/anthropic-tells-investors/
 - simonwillison.net/2026/Oct/16/code-review/
@@ -109,6 +112,9 @@
 - oneusefulthing.org/p/the-organizational-ai-gap
 
 ### @swyx
+- latent.space/p/ainews-gpt-live-1-2/
+- latent.space/p/ainews-claude-conjectures/
+- latent.space/p/langchain-agents/
 - latent.space/p/ainews-quasi-riemann-hypothesis-openai
 - latent.space/p/ainews-typesafejev-at-100m-arr-75b
 - 2110065576764686421
@@ -135,6 +141,7 @@
 - latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/
 
 ### @rasbt
+- magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4
 - 2108908657786355788
 - 2111448141119856866
 - magazine.sebastianraschka.com/p/building-reasoning-models
@@ -211,3 +218,5 @@
 - **Datasette Advent** — simonw running through Dec 24; next run covers Days 14–21; look for the AI-native integration days (likely 15–20).
 - **karpathy** — Returned with Civilization map (Dec 7); watch for more posts; first return after 30+ days is worth noting in next digest if he continues posting.
 - **Gemini 4 Neon** — still worth checking if community benchmark replications have landed.
+
+- **2026-12-21 run** — X pulls return HTTP 410 for all accounts; only blog items available (simonw, swyx, rasbt). Store snippets are truncated. Datasette Advent finishes Dec 24.
