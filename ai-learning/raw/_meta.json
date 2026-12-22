@@ -1,5 +1,5 @@
 {
-  "last_pull_utc": "2026-12-21T00:02:03.846790+00:00",
+  "last_pull_utc": "2026-12-22T00:02:28.584822+00:00",
   "accounts": {
     "bcherny": {
       "error": "x: HTTP Error 410: Gone"
@@ -15,9 +15,9 @@
       "errors": [
         "x: HTTP Error 410: Gone"
       ],
-      "total_posts": 372,
-      "new_this_pull": 29,
-      "newest_date": "2026-12-20T22:50:17+00:00"
+      "total_posts": 375,
+      "new_this_pull": 3,
+      "newest_date": "2026-12-21T23:59:32+00:00"
     },
     "karpathy": {
       "source": "https://karpathy.bearblog.dev/feed/",
@@ -33,18 +33,18 @@
       "errors": [
         "x: HTTP Error 410: Gone"
       ],
-      "total_posts": 539,
+      "total_posts": 540,
       "new_this_pull": 1,
-      "newest_date": "2026-11-30T22:03:20+00:00"
+      "newest_date": "2026-12-21T19:38:51+00:00"
     },
     "swyx": {
       "source": "https://www.latent.space/feed",
       "errors": [
         "x: HTTP Error 410: Gone"
       ],
-      "total_posts": 697,
-      "new_this_pull": 20,
-      "newest_date": "2026-12-19T06:17:33+00:00"
+      "total_posts": 699,
+      "new_this_pull": 2,
+      "newest_date": "2026-12-21T19:58:55+00:00"
     },
     "rasbt": {
       "source": "https://magazine.sebastianraschka.com/feed",
@@ -52,7 +52,7 @@
         "x: HTTP Error 410: Gone"
       ],
       "total_posts": 108,
-      "new_this_pull": 2,
+      "new_this_pull": 0,
       "newest_date": "2026-12-19T12:51:30+00:00"
     },
     "levelsio": {
