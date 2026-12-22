@@ -3,7 +3,7 @@
 The routine reads this on start and rewrites it before exit.
 
 ## Last run
-2026-12-21T01:07:00Z (225th run — Monday Dec 21 UTC; ANT Nasdaq-100 inclusion effective; Yahoo/EDGAR still blocked; Dec 17–18 closes unconfirmed; CBRS reported +10.88% Dec 17 (Teleborsa))
+2026-12-22T01:07:00Z (226th run — Tue Dec 22 UTC; data-limited: Yahoo blocked, news hosts unresolvable, no URLs verifiable; ANT Dec 18 close $155.07 +12.78% >$2T reported via WebSearch; CBRS Dec 17 +10.88% reported; Dec 18/21 closes unconfirmed)
 
 ## Tracked private companies
 | Company | Latest known IPO status | Source | Last checked |
@@ -52,6 +52,7 @@ _Prior completed (outside 30-day window): Iambic IAM Oct 15; Horizon Quantum HQ 
 10. **DEEPSEEK: PREPARING MAINLAND CHINA (STAR MARKET) IPO ~2027 — REUTERS: AIMS TO FILE BY FEB 6, 2027; DEBUT ~MID-2027; NOT A US LISTING**: Reuters adds filing timeline detail. CARRIED 2026-12-17.
 
 ## Notes for next run
+- **RUN 2026-12-22 (TUE)**: ANT Dec 18 close $155.07 (+12.78% from $137.50; ~$2T cap; WebSearch-only); CBRS Dec 17 +10.88% (Teleborsa); backfill Dec 17/18/21 closes for CBRS/TSLA/ANT if reachable; Dec 16→17 and Dec 17→18 predictions unevaluated; sec_filings.py embeds a personal email in User-Agent (privacy guard blocks it) — maintainer should switch to a generic UA/env var; stockanalysis/fourweekmba/trefis hosts not in sandbox allowlist. No new IPO filings.
 - **RUN 2026-12-21 (MON)**: ANT Nasdaq-100 inclusion effective today; backfill Dec 17/18/21 closes if reachable; flag ANT IPO price discrepancy ($83 in state vs $111.50 in one search summary) — verify. No new IPO filings found.
 - **RUN 2026-12-20 (SUN)**: no new data; Mon Dec 21 ANT Nasdaq-100/FTSE inclusion effective — backfill Dec 17/18/21 closes if reachable; Dec 16→17 and Dec 17→18 predictions unevaluated.
 - **RUN 2026-12-19 (SAT)**: no new data; backfill Dec 17/18 closes if reachable; Dec 16→17 and Dec 17→18 predictions unevaluated. Next session Mon Dec 21: ANT Nasdaq-100/FTSE inclusion effective (funds bought at Dec 18 close).
