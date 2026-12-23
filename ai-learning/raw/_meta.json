@@ -1,5 +1,5 @@
 {
-  "last_pull_utc": "2026-12-22T00:02:28.584822+00:00",
+  "last_pull_utc": "2026-12-23T00:00:05.344264+00:00",
   "accounts": {
     "bcherny": {
       "error": "x: HTTP Error 410: Gone"
@@ -16,7 +16,7 @@
         "x: HTTP Error 410: Gone"
       ],
       "total_posts": 375,
-      "new_this_pull": 3,
+      "new_this_pull": 0,
       "newest_date": "2026-12-21T23:59:32+00:00"
     },
     "karpathy": {
@@ -34,7 +34,7 @@
         "x: HTTP Error 410: Gone"
       ],
       "total_posts": 540,
-      "new_this_pull": 1,
+      "new_this_pull": 0,
       "newest_date": "2026-12-21T19:38:51+00:00"
     },
     "swyx": {
@@ -42,18 +42,18 @@
       "errors": [
         "x: HTTP Error 410: Gone"
       ],
-      "total_posts": 699,
-      "new_this_pull": 2,
-      "newest_date": "2026-12-21T19:58:55+00:00"
+      "total_posts": 700,
+      "new_this_pull": 1,
+      "newest_date": "2026-12-22T03:18:21+00:00"
     },
     "rasbt": {
       "source": "https://magazine.sebastianraschka.com/feed",
       "errors": [
         "x: HTTP Error 410: Gone"
       ],
-      "total_posts": 108,
-      "new_this_pull": 0,
-      "newest_date": "2026-12-19T12:51:30+00:00"
+      "total_posts": 110,
+      "new_this_pull": 2,
+      "newest_date": "2026-12-21T23:10:40+00:00"
     },
     "levelsio": {
       "error": "x: HTTP Error 410: Gone"
