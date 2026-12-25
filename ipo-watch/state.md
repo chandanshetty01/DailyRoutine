@@ -3,6 +3,7 @@
 The routine reads this on start and rewrites it before exit.
 
 ## Last run
+2026-12-25T01:10:00Z (229th run — Fri Dec 25 US market holiday; data-limited, Yahoo/EDGAR blocked; no new filings; OpenAI reportedly H1 2027 per Business Insider, secondary)
 2026-12-24T01:10:00Z (228th run — Thu Dec 24 UTC; data-limited: Yahoo/EDGAR blocked, sec_filings.py refused by privacy guard; ANT Dec 21 close ~$148.50 (−4.24%, unverified snippet); CBRS Dec 18 close $142.52 still latest; no new AI/quantum filings)
 
 ## Tracked private companies
@@ -52,6 +53,7 @@ _Prior completed (outside 30-day window): Iambic IAM Oct 15; Horizon Quantum HQ 
 10. **DEEPSEEK: PREPARING MAINLAND CHINA (STAR MARKET) IPO ~2027 — REUTERS: AIMS TO FILE BY FEB 6, 2027; DEBUT ~MID-2027; NOT A US LISTING**: Reuters adds filing timeline detail. CARRIED 2026-12-17.
 
 ## Notes for next run
+- **RUN 2026-12-25 (FRI, holiday)**: markets closed; next session Mon Dec 28; still backfill Dec 21–24 closes for ANT/CBRS/TSLA; Yahoo 403 persists; Slack post skipped (no data of note).
 - **RUN 2026-12-24 (THU)**: Dec 24 half-day, Dec 25 closed; next session Mon Dec 28. ANT Dec 21 close ~$148.50 (stockanalysis snippet; valueaddvc says >11% intraday drop); Dec 22/23 closes for ANT/CBRS/TSLA still unconfirmed; yfinance install works but Yahoo 403; forecast_audit evaluate yields nothing offline; sec_filings.py UA contains a personal email (privacy guard blocks) — maintainer fix needed.
 - **RUN 2026-12-23 (WED)**: ANT Dec 22 ~$140–146.50 (massive.com snapshot, unconfirmed) vs Dec 18 $155.07; CBRS Dec 18 close $142.52; TSLA Dec 22 search results mixed with 2025 — unreliable; LARSU quantum SPAC ($150M) added; Dec calendar empty; still backfill Dec 21/22 closes; Dec 17→18 predictions unevaluated; sec_filings.py UA issue persists.
 - **RUN 2026-12-22 (TUE)**: ANT Dec 18 close $155.07 (+12.78% from $137.50; ~$2T cap; WebSearch-only); CBRS Dec 17 +10.88% (Teleborsa); backfill Dec 17/18/21 closes for CBRS/TSLA/ANT if reachable; Dec 16→17 and Dec 17→18 predictions unevaluated; sec_filings.py embeds a personal email in User-Agent (privacy guard blocks it) — maintainer should switch to a generic UA/env var; stockanalysis/fourweekmba/trefis hosts not in sandbox allowlist. No new IPO filings.
