@@ -1,8 +1,8 @@
 # ai-learning state
 
-**Last run:** 2026-12-21T01:15:00Z
-**Window:** 2026-12-14 → 2026-12-21
-**Next run:** 2026-12-28
+**Last run:** 2026-12-28T01:10:00Z
+**Window:** 2026-12-21 → 2026-12-28
+**Next run:** 2027-01-04
 
 ---
 
@@ -71,6 +71,9 @@
 - simonwillison.net/2026/Dec/8/anthropic/
 - simonwillison.net/2026/Dec/9/running-local-llms/
 - simonwillison.net/2026/Dec/10/claude-model-4/
+- simonwillison.net/2026/Dec/21/claude-5-6/
+- simonwillison.net/2026/Dec/26/sholto-douglas/
+- simonwillison.net/2026/Dec/23/boris-cherny/
 
 ### @karpathy
 - 2109361546505966046
@@ -110,6 +113,7 @@
 - 2125363024169222530
 - 2125620479461573034
 - oneusefulthing.org/p/the-organizational-ai-gap
+- oneusefulthing.org/p/machines-i-built-in-my-sleep
 
 ### @swyx
 - latent.space/p/ainews-gpt-live-1-2/
@@ -139,6 +143,9 @@
 - latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/
 - latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/
 - latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/
+- latent.space/p/ainews-agent-oversight/
+- latent.space/p/goodfire-2/
+- latent.space/p/greptile/
 
 ### @rasbt
 - magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4
@@ -156,6 +163,7 @@
 - sebastianraschka.com/blog/2026/algorithmic-secrets-in-llm-research.html
 - sebastianraschka.com/blog/2026/amazon-ergo-1-1t-architecture-notes.html
 - 2130668790702825665
+- magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42
 
 ### @levelsio
 - 2109262337500705094
@@ -220,3 +228,5 @@
 - **Gemini 4 Neon** — still worth checking if community benchmark replications have landed.
 
 - **2026-12-21 run** — X pulls return HTTP 410 for all accounts; only blog items available (simonw, swyx, rasbt). Store snippets are truncated. Datasette Advent finishes Dec 24.
+
+- **2026-12-28 run** — X still 410 for all; blog items only. Claude 5.6 launched Dec 21 (#DeClaude pushback). Datasette Advent finished Dec 25. Karpathy blog silent since Nov 7.
