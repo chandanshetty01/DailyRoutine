@@ -1,5 +1,5 @@
 {
-  "last_pull_utc": "2026-12-27T00:00:06.318208+00:00",
+  "last_pull_utc": "2026-12-28T00:00:04.313960+00:00",
   "accounts": {
     "bcherny": {
       "error": "x: HTTP Error 410: Gone"
@@ -15,9 +15,9 @@
       "errors": [
         "x: HTTP Error 410: Gone"
       ],
-      "total_posts": 387,
-      "new_this_pull": 2,
-      "newest_date": "2026-12-26T05:10:47+00:00"
+      "total_posts": 390,
+      "new_this_pull": 3,
+      "newest_date": "2026-12-27T12:25:25+00:00"
     },
     "karpathy": {
       "source": "https://karpathy.bearblog.dev/feed/",
@@ -43,7 +43,7 @@
         "x: HTTP Error 410: Gone"
       ],
       "total_posts": 705,
-      "new_this_pull": 1,
+      "new_this_pull": 0,
       "newest_date": "2026-12-26T23:44:20+00:00"
     },
     "rasbt": {
