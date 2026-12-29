@@ -1,5 +1,5 @@
 {
-  "last_pull_utc": "2026-12-28T00:00:04.313960+00:00",
+  "last_pull_utc": "2026-12-29T00:00:07.129116+00:00",
   "accounts": {
     "bcherny": {
       "error": "x: HTTP Error 410: Gone"
@@ -16,7 +16,7 @@
         "x: HTTP Error 410: Gone"
       ],
       "total_posts": 390,
-      "new_this_pull": 3,
+      "new_this_pull": 0,
       "newest_date": "2026-12-27T12:25:25+00:00"
     },
     "karpathy": {
@@ -42,9 +42,9 @@
       "errors": [
         "x: HTTP Error 410: Gone"
       ],
-      "total_posts": 705,
-      "new_this_pull": 0,
-      "newest_date": "2026-12-26T23:44:20+00:00"
+      "total_posts": 706,
+      "new_this_pull": 1,
+      "newest_date": "2026-12-28T15:00:00+00:00"
     },
     "rasbt": {
       "source": "https://magazine.sebastianraschka.com/feed",
