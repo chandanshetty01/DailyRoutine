@@ -3,6 +3,7 @@
 The routine reads this on start and rewrites it before exit.
 
 ## Last run
+2027-01-01T01:07:00Z (235th run — Fri Jan 1 holiday; data-limited: Bash helpers refused by privacy guard, trefis not resolvable; ANT Dec 24 $157.05 still latest; CBRS Dec 28 ~$125 (−5.1%, unverified snippet); no new filings; Slack skipped)
 2026-12-31T01:07:00Z (234th run — Thu Dec 31; data-limited: Bash helpers refused by privacy guard; ANT Dec 24 $157.05 still latest; CBRS snippet: Dec 24 close $131.31, ~$121 intraday Dec 28 (unverified); no new filings; Slack skipped)
 2026-12-30T01:07:00Z (233rd run — Wed Dec 30; data-limited: Yahoo proxy 403, helpers unusable; no new closes found after ANT Dec 24 $157.05 / CBRS Dec 22 $127.89 / TSLA Dec 24 ~$393.52; no new filings; Slack skipped)
 2026-12-28T01:07:00Z (232nd run — Mon Dec 28 UTC, pre-market; data-limited: Bash helpers blocked by privacy guard; no new sessions since Dec 24 (ANT $157.05 record, TSLA ~$393.52 vs $392.05 conflict, CBRS Dec 22 $127.89); no new filings; Slack skipped)
@@ -58,6 +59,7 @@ _Prior completed (outside 30-day window): Iambic IAM Oct 15; Horizon Quantum HQ 
 10. **DEEPSEEK: PREPARING MAINLAND CHINA (STAR MARKET) IPO ~2027 — REUTERS: AIMS TO FILE BY FEB 6, 2027; DEBUT ~MID-2027; NOT A US LISTING**: Reuters adds filing timeline detail. CARRIED 2026-12-17.
 
 ## Notes for next run
+- **RUN 2027-01-01 (FRI, holiday)**: markets closed; next session Mon Jan 4; backfill Dec 28–31 closes for ANT/CBRS/TSLA; CBRS Dec 28 ~$125 (Trefis snippet), Q4 earnings est. Feb 19, 2027; ANT unlock Jan 5; helpers still blocked (maintainer: generic User-Agent).
 - **RUN 2026-12-28 (MON, 01:07 UTC)**: no change vs Dec 27 run. Backfill Dec 28 closes next run; Dec 23–24 CBRS close still unknown; helpers still blocked (maintainer: replace email in User-Agent with generic/env var).
 - **RUN 2026-12-27 (SUN)**: next session Mon Dec 28. Latest snippets: ANT Dec 24 ~$157.05 (+2.71%, record, ~$2.04T); TSLA Dec 22 ~$392.16 / Dec 23 $394.02 / Dec 24 $393.52 (state's $363 anchor stale; ~$6 above 200d MA ~$387); CBRS Dec 21 $141.38 → Dec 22 $127.89 (−9.5%), Dec 23–24 unknown. All unverified (fetch hosts blocked). Helpers (market_data/sec_filings/forecast_audit) still refused by privacy guard — maintainer fix needed. No Slack send.
 - **RUN 2026-12-26 (SAT)**: markets closed; next session Mon Dec 28; backfill Dec 21–24 closes (ANT Dec 22 ~$137.85 unverified, Dec 21 conflicting $148.50 vs ~$138); no new filings; Slack not sent.
