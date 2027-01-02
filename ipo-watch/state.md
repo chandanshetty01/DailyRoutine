@@ -3,6 +3,7 @@
 The routine reads this on start and rewrites it before exit.
 
 ## Last run
+2027-01-02T01:07:00Z (236th run — Sat Jan 2; data-limited: Yahoo proxy 403, helpers unusable; ANT Dec 24 $157.05 last confirmed, Dec 31 ~$143 unverified snippet; CBRS Dec 28 ~$125 unverified; no new filings; Slack skipped)
 2027-01-01T01:07:00Z (235th run — Fri Jan 1 holiday; data-limited: Bash helpers refused by privacy guard, trefis not resolvable; ANT Dec 24 $157.05 still latest; CBRS Dec 28 ~$125 (−5.1%, unverified snippet); no new filings; Slack skipped)
 2026-12-31T01:07:00Z (234th run — Thu Dec 31; data-limited: Bash helpers refused by privacy guard; ANT Dec 24 $157.05 still latest; CBRS snippet: Dec 24 close $131.31, ~$121 intraday Dec 28 (unverified); no new filings; Slack skipped)
 2026-12-30T01:07:00Z (233rd run — Wed Dec 30; data-limited: Yahoo proxy 403, helpers unusable; no new closes found after ANT Dec 24 $157.05 / CBRS Dec 22 $127.89 / TSLA Dec 24 ~$393.52; no new filings; Slack skipped)
